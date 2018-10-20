@@ -16,7 +16,7 @@ Use Case 10: US 02.09.01: Reminder to Take Photo of Area <br/>
 Use Case 11: US 02.10.01: Slideshow Mode <br/>
 
 _User Profile_ <br/>
-Use Case 12: US 03.01.01, 03.01.02, 03.01.03: Create User Profile <br/>
+[Use Case 12:](#up1) US 03.01.01, 03.01.02, 03.01.03: Create User Profile <br/>
 Use Case 13: US 03.02.01: Edit Profile Contact Information <br/>
 Use Case 14: US 03.03.01: Retrieve Contact Information from Username <br/>
 
@@ -42,5 +42,7 @@ Use Case 24: US 10.02.01 & 10.03.01: View Geo Location for Record <br/>
 _Body-Locations_ <br/>
 TBD 
 
+
+<a name="up1"></a>
 
 
