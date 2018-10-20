@@ -8,35 +8,35 @@ _Task Basics_ <br/>
 [Use Case 5:](#tb5) US 01.05.01 & 02.02.01: Add a Record <br/>
 
 _Record Details_ <br/>
-Use Case 7: US 02.01.01: View All Records of a Problem  <br/>
-Use Case 8: US 02.07.01 & 07.01.03: Add Comment Records  <br/>
-Use Case 9: US 02.08.01: Add a Timestamp <br/>
-Use Case 10: US 02.09.01: Reminder to Take Photo of Area <br/>
-Use Case 11: US 02.10.01: Slideshow Mode <br/>
+[Use Case 6:](#rd1) US 02.01.01: View All Records of a Problem  <br/>
+[Use Case 7:](#rd2) US 02.07.01 & 07.01.03: Add Comment Records  <br/>
+[Use Case 8:](#rd3) US 02.08.01: Add a Timestamp <br/>
+[Use Case 9:](#rd4) US 02.09.01: Reminder to Take Photo of Area <br/>
+[Use Case 10:](#rd5) US 02.10.01: Slideshow Mode <br/>
 
 _User Profile_ <br/>
-[Use Case 12:](#up1) US 03.01.01, 03.01.02, 03.01.03: Create User Profile <br/>
-[Use Case 13:](#up2) US 03.02.01: Edit Profile Contact Information <br/>
-[Use Case 14:](#up3) US 03.03.01: Retrieve Contact Information from Username <br/>
+[Use Case 11:](#up1) US 03.01.01, 03.01.02, 03.01.03: Create User Profile <br/>
+[Use Case 12:](#up2) US 03.02.01: Edit Profile Contact Information <br/>
+[Use Case 13:](#up3) US 03.03.01: Retrieve Contact Information from Username <br/>
 
 _Searching_ <br/>
-Use Case 15: US 04.01.01: Search for Problems <br/>
-Use Case 16: US 04.02.01: ?????? <br/>
+Use Case 14: US 04.01.01: Search for Problems <br/>
+Use Case 15: US 04.02.01: ?????? <br/>
 
 _Patient Assigned_ <br/>
-Use Case 17: US 06.01.01: View Assigned Patients <br/>
+Use Case 16: US 06.01.01: View Assigned Patients <br/>
 
 _Care Provider_ <br/>
-Use Case 18: US 07.01.01: Add Assigned Patients <br/>
-Use Case 19: US 07.01.02: Browse Patient Problems <br/>
+Use Case 17: US 07.01.01: Add Assigned Patients <br/>
+Use Case 18: US 07.01.02: Browse Patient Problems <br/>
 
 _Photographs_ <br/>
-Use Case 21: US 09.01.01, 09.01.02, & 09.03.01: Add a Photo <br/>
-Use Case 22: US 09.02.01: View Photos <br/>
+Use Case 19: US 09.01.01, 09.01.02, & 09.03.01: Add a Photo <br/>
+Use Case 20: US 09.02.01: View Photos <br/>
 
 _Geo-location and Maps_ <br/>
-Use Case 23: US 10.01.01: Add Geo Location to Record <br/>
-Use Case 24: US 10.02.01 & 10.03.01: View Geo Location for Record <br/>
+Use Case 21: US 10.01.01: Add Geo Location to Record <br/>
+Use Case 22: US 10.02.01 & 10.03.01: View Geo Location for Record <br/>
 
 _Body-Locations_ <br/>
 TBD 
@@ -130,8 +130,98 @@ Use Case 5:
 |Alternative Flow||
 |Exceptions|3. User cancels record addition<br/> 3.1 Return to 2|
 
+<a name="rd1"></a>
+<br/>
+Use Case 6:
 
-Use Case 5:
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 02.01.01|
+|Name|View All Records of Problem|
+|Actors|Patient, Care provider|
+|Goal|View list of all records of problem|
+|Trigger|Clicking on the record|
+|Precondition|Problem must already exist|
+|Postcondition|User can view records titles, description, photos, ect.|
+|Constraints|User must be a patient|
+|Basic Flow|1. User selects record<br/> 2. System opens a screen with all records of problem that user has added<br/> 3. User can scroll through each record and click on the records.|
+|Alternative Flow||
+|Exceptions||
+
+<a name="rd2"></a>
+<br/>
+Use Case 7:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 02.07.01, 07.01.03|
+|Name|Add Comment Records|
+|Actors|Care provider|
+|Goal|Care provider can add new comment records for the patient|
+|Trigger|User selects "Add comment" button|
+|Precondition|Problem must exist, must be care provider, must be on record they want to add comment too|
+|Postcondition|A new comment record is added to the problem|
+|Constraints|Patient must be a patient of the care provider|
+|Basic Flow|1. Care Provider clicks on “add comment” button for the record they want<br/> 2. System opens dialog or section where user can type comment in<br/> 3. User adds comment<br/> 4. System saves comment to the record|
+|Alternative Flow||
+|Exceptions||
+
+<a name="rd3"></a>
+<br/>
+Use Case 8:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 02.08.01|
+|Name|Add a Time-Stamp|
+|Actors|Patient|
+|Goal|Add a timestamp to record |
+|Trigger|Add a Record|
+|Precondition|A record has been created|
+|Postcondition|New time-stamp is attached to record|
+|Constraints|Cannot be in the future|
+|Basic Flow|1. User clicks Add a Record<br/> 2. System prompts user to add a time<br/> 3. User picks a time to be attached to the record and hits add button<br/> 4. Systems adds chosen time to the record|
+|Alternative Flow||
+|Exceptions|_User does not choose time_<br/> 3.1 System stays with dialog time picker open until user chooses time<br/> 3.1 (or) system adds a default time in (current time)<br/> 3.2 Go back to 3|
+
+<a name="rd4"></a>
+<br/>
+Use Case 9:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 02.10.01|
+|Name|Slideshow Mode|
+|Actors|Patient|
+|Goal|Show a slideshow of the photos|
+|Trigger|View photos, click on photo to enlarge and enter slideshow mode|
+|Precondition|Must be on view photos|
+|Postcondition|Photos are viewed in slideshow mode|
+|Constraints|User can only go through however many photos they added to the record|
+|Basic Flow|1. User clicks photo<br/> 2. System full screens photo “slideshow mode”<br/> 3. User can swipe back and forth through all the photos<br/> 4. System changes photo on screen based on which way user chooses (forwards/backwards)<br/> 5. User hits exit slideshow button<br/> 6. System goes back to records screen|
+|Alternative Flow||
+|Exceptions|_There are no photos added in the record_<br/> 2.1 System alerts the user there are no photos for slideshow mode<br/> 2.2 System exits out of slideshow mode<br/> _User gets to end photo_<br/> 4.1 System stays on last photo and doesn’t move again<br/> 4.2 Go to 3|
+
+<a name="rd1"></a>
+<br/>
+Use Case 10:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories||
+|Name||
+|Actors||
+|Goal||
+|Trigger||
+|Precondition||
+|Postcondition||
+|Basic Flow||
+|Alternative Flow||
+|Exceptions||
+
+<a name="rd1"></a>
+<br/>
+Use Case 6:
 
 |Type|Description|
 |----|-----------|
