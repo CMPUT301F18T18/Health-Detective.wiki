@@ -17,8 +17,8 @@ Use Case 11: US 02.10.01: Slideshow Mode <br/>
 
 _User Profile_ <br/>
 [Use Case 12:](#up1) US 03.01.01, 03.01.02, 03.01.03: Create User Profile <br/>
-Use Case 13: US 03.02.01: Edit Profile Contact Information <br/>
-Use Case 14: US 03.03.01: Retrieve Contact Information from Username <br/>
+[Use Case 13:](#up2) US 03.02.01: Edit Profile Contact Information <br/>
+[Use Case 14:](#up3) US 03.03.01: Retrieve Contact Information from Username <br/>
 
 _Searching_ <br/>
 Use Case 15: US 04.01.01: Search for Problems <br/>
@@ -44,5 +44,9 @@ TBD
 
 
 <a name="up1"></a>
+
+<a name="up2"></a>
+
+<a name="up3"></a>
 
 
