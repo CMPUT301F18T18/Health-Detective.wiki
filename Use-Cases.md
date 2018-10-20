@@ -10,7 +10,8 @@ Use Case 5: US 01.05.01, 02.02.01, 02.03.01, 02.04.01, <br/>
 
 _Record Details_ <br/>
 Use Case 6: US 02.01.01: View All Records of a Problem  <br/>
-Use Case 6: US 02.01.01:  <br/>
-Use Case 6: US 02.01.01:  <br/>
-Use Case 6: US 02.01.01:  <br/>
-Use Case 6: US 02.01.01:  <br/>
+Use Case 6: US 02.07.01: Add Comment Records  <br/>
+Use Case 6: US 02.08.01: Add a Timestamp <br/>
+Use Case 6: US 02.09.01: Reminder to Take Photo of Area <br/>
+Use Case 6: US 02.10.01: Slideshow Mode <br/>
+
