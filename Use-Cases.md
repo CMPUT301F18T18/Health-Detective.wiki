@@ -391,7 +391,7 @@ Use Case 20:
 |Type|Description|
 |----|-----------|
 |Addressed User Stories|US 02.06.01, US 09.01.01, US 09.01.02, US 09.03.01|
-|Name|Add a photo|
+|Name|Add a Photo|
 |Actors|Patients|
 |Goal|Upload a photo to be attached to a specific record|
 |Trigger|US 01.05.01 (Add a Record), button|
@@ -426,7 +426,7 @@ Use Case 22:
 |Type|Description|
 |----|-----------|
 |Addressed User Stories|US 10.01.01 |
-|Name|Add Geolocation to Record|
+|Name|Add Geo Location to Record|
 |Actors|Patients|
 |Goal|Patient can add new geolocation for a record|
 |Trigger|User click on the displayed map|
