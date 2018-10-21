@@ -532,7 +532,7 @@ Use Case 28:
 |Type|Description|
 |----|-----------|
 |Addressed User Stories|11.04.01|
-|Name|See body location|
+|Name|See Body Location|
 |Actors|Patient|
 |Goal|When viewing a body location, pictures pertaining to that body location are displayed|
 |Trigger|View location|
