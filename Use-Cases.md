@@ -36,11 +36,12 @@ _Photographs_ <br/>
 [Use Case 21:](#p2) US 09.02.01: View Photos <br/>
 
 _Geo-location and Maps_ <br/>
-Use Case 22: US 10.01.01: Add Geo Location to Record <br/>
-Use Case 23: US 10.02.01 & 10.03.01: View Geo Location for Record <br/>
+[Use Case 22:](#gl1) US 10.01.01: Add Geo Location to Record <br/>
+[Use Case 23:](#gl2) US 10.02.01 & 10.03.01: View Geo Location for Record <br/>
 
 _Body-Locations_ <br/>
-TBD 
+[Use case 24:](#bl1) US 11.01.01, 11.02.01 & 11.03.01: Add Body Location Photo(s)<br/>
+[Use case 25:](#bl2) US 11.04.01: See Body Location<br/>
 
 <a name="tb1"></a>
 <br/>
@@ -415,6 +416,75 @@ Use Case 21:
 |Precondition|Record must be specified, photo must be added to specified record|
 |Postcondition|Photo appears|
 |Basic Flow|1. User indicates they wish to view a photo<br/> 2. System finds and displays photo<br/> 3. User exits photo|
+|Alternative Flow||
+|Exceptions||
+
+<a name="gl1"></a>
+<br/>
+Use Case 22:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 10.01.01 |
+|Name|Add Geolocation to Record|
+|Actors|Patients|
+|Goal|Patient can add new geolocation for a record|
+|Trigger|User click on the displayed map|
+|Precondition|Record must exist or currently editing a new record |
+|Postcondition|Geo location is saved under chosen record|
+|Basic Flow|1. User clicks on map<br/> 2. User adds a new pin for location<br/> 3. User choose to save<br/> 4. System brings user back to record view. |
+|Alternative Flow||
+|Exceptions|_Cancel adding location_<br/> 1.1  User does not want to add geolocation for record<br/> 1.2 user clicks on area out of the the map|
+
+<a name="gl2"></a>
+<br/>
+Use Case 23:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 10.02.01, US 10.03.01|
+|Name|View Geo Location for Record|
+|Actors|Patients, Care Provider|
+|Goal|Patient and Care Provider view history geolocation for records on a map.|
+|Trigger|User click on currently existing record|
+|Precondition|Record exists|
+|Postcondition|Display the clickable pin with geo information|
+|Constraints|The record must have a geo location|
+|Basic Flow|1. User opens map in an existing record<br/> 2. User clicks on a pin to view detail<br/> 3. User clicks on back button<br/> 4. System brings user back to the record|
+|Alternative Flow||
+|Exceptions||
+
+<a name="bl1"></a>
+<br/>
+Use Case 24:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 11.01.01, 11.02.01, 11.03.01|
+|Name|Add Body Location Photo(s)|
+|Actors|Patient|
+|Goal|Create a reference to body locations for photos|
+|Trigger|"Add a photo" Button|
+|Precondition|Photo must exist, record must exist|
+|Postcondition|Photo has a saved body location|
+|Basic Flow|1. User decides to add  body location photo(s)<br/> 2. System prompts for body area<br/> 3. User picks body area on image<br/> 4. System prompts for image selection<br/> 5. User picks image<br/> 6. System allows user to specify where on the picture the problem is<br/> 7. User picks location<br/> 8. System registers photo|
+|Alternative Flow||
+|Exceptions||
+
+<a name="bl2"></a>
+<br/>
+Use Case 25:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|11.04.01|
+|Name|See body location|
+|Actors|Patient|
+|Goal|When viewing a body location, pictures pertaining to that body location are displayed|
+|Trigger|View location|
+|Precondition|Record and body location must exist|
+|Postcondition|Body-Location picture appears|
+|Basic Flow|1. User selects body location (on drawing) to view images relating to that body part<br/> 2. System brings up all body location photos related to the selected part<br/> 3. User selects body location photo<br/> 4. System displays photo along with where the problem occurs on the photo|
 |Alternative Flow||
 |Exceptions||
 
