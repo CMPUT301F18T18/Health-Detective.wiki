@@ -6,3 +6,10 @@ These are the people who will be using out program. User is split up into 2 subc
 
 * **Patient** - The main user of our program. A patient is a user who wants to track their medical problems by means of creating extensive records to keep track of a problem.
 * **Care Provider** - The other user of our program. A Care Provider is a user that wants to keep track of their Patient's medical problems and has different tools to do so.
+
+**Tasks**
+
+These are the basic functionalities of different parts of our program.
+
+* **Problem** - A problem is something that the user creates to track a medical issue that they have, and within a problem there are more specific records.
+* **Record** -  A record is specific document that is meant to keep track of a patient's problem as it progresses. A record can consist of multiple photos with associated body-location photos, a title, comments,  geo-locations, and time-stamps.
