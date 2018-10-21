@@ -132,7 +132,7 @@ Use Case 5:
 |Trigger|User selects the "+" Button|
 |Precondition|User must be patient, and logged in. Problem must already exist|
 |Postcondition|Record has been attached to a problem|
-|Includes|Add a Photo, Add a Location, Add a Geolocation, Add a Comment, Add a Title|
+|Includes|Add a Photo ([Use case 22](#p1)), Add a Geo Location to Record ([Use case 24](#gl1)), Add Title and Comment to Record ([Use case 7](#rd6))|
 |Basic Flow|1. User selects problem they wish to add record too<br/> 2. System displays problems attributes<br/> 3. User selects “add record”<br/> 4. System displays “add record” activity<br/> 5. User adds desired information to the record and submits<br/> 6. System adds record to problem|
 |Alternative Flow||
 |Exceptions|3. User cancels record addition<br/> 3.1 Return to 2|
