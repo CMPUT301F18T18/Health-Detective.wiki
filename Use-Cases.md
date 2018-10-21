@@ -96,10 +96,10 @@ Use Case 3:
 |Precondition|Problem must already exist, User must be logged in|
 |Postcondition|Details have been updated for problem|
 |Constraints|Problem title max 30 characters<br/> Problem description max 300 characters|
-|Related Artifacts|Add Problem|
 |Basic Flow|1. User clicks on “edit problem”  for desired problem<br/> 2. System opens a second edit activity<br/> 3. User edits desired content and clicks “submit”<br/> 4. System updates problem information and returns to problem list activity|
 |Alternative Flow|1. Add problem calls this Use Case<br/> 2. System opens a second edit activity<br/> 3. User edits desired content and clicks “submit”<br/> 4. System updates problem information and returns to problem list activity|
 |Exceptions|_App crashes during update_<br/> 3.1 Revert to save data before updates made|
+|Related Artifacts|[Use case 1](#tb1)|
 
 <a name="tb4"></a>
 <br/>
