@@ -49,7 +49,7 @@ Use case 1:
 
 |Type|Description|
 |----|-----------|
-|Addressed User Stories|US 01.01.01|
+|Addressed User Stories|US 01.01.01, 01.01.02, 01.01.03|
 |Name|Create New Problem|
 |Actors|Patient|
 |Goal|Create a new problem with a title, a start date, and a description of the problem (optional)|
