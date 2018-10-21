@@ -9,42 +9,43 @@ _Task Basics_ <br/>
 
 _Record Details_ <br/>
 [Use Case 6:](#rd1) US 02.01.01: **View All Records of a Problem**  <br/>
-[Use Case 7:](#rd6) US 02.03.01: **Add Geo-location to Record**  <br/>
-[Use Case 8:](#rd7) US 02.04.01: **Add Body location to Record**  <br/>
-[Use Case 9:](#rd8) US 02.05.01: **Add Title and Comment to Record**  <br/>
-[Use Case 10:](#rd2) US 02.07.01 & 07.01.03: **Add Comment Records**  <br/>
-[Use Case 11:](#rd3) US 02.08.01: **Add a Time-stamp** <br/>
-[Use Case 12:](#rd4) US 02.09.01: **Consistent Photo Technique** <br/>
-[Use Case 13:](#rd5) US 02.10.01: **Slideshow Mode** <br/>
+[Use Case 7:](#rd6) US 02.05.01: **Add Title and Comment to Record**  <br/>
+[Use Case 8:](#rd2) US 02.07.01 & 07.01.03: **Add Comment Records for Patient**  <br/>
+[Use Case 9:](#rd3) US 02.08.01: **Add a Time-stamp** <br/>
+[Use Case 10:](#rd4) US 02.09.01: **Consistent Photo Technique** <br/>
+[Use Case 11:](#rd5) US 02.10.01: **Slideshow Mode** <br/>
 
 _User Profile_ <br/>
-[Use Case 14:](#up1) US 03.01.01, 03.01.02, 03.01.03: **Create User Profile** <br/>
-[Use Case 15:](#up2) US 03.02.01: **Edit Profile Contact Information** <br/>
-[Use Case 16:](#up3) US 03.03.01: **Retrieve Contact Information from Username** <br/>
+[Use Case 12:](#up1) US 03.01.01, 03.01.02, 03.01.03: **Create User Profile** <br/>
+[Use Case 13:](#up2) US 03.02.01: **Edit Profile Contact Information** <br/>
+[Use Case 14:](#up3) US 03.03.01: **Retrieve Contact Information from Username** <br/>
 
 _Searching_ <br/>
-[Use Case 17:](#s1) US 04.01.01: **Search Problems** <br/>
-[Use Case 18:](#s2) US 04.02.01: **Search Problems by Geo-location** <br/>
-[Use Case 19:](#s3) US 04.02.01: **Search Problems by Body-location** <br/>
+[Use Case 15:](#s1) US 04.01.01: **Search Problems** <br/>
+[Use Case 16:](#s2) US 04.02.01: **Search Problems by Geo-location** <br/>
+[Use Case 17:](#s3) US 04.02.01: **Search Problems by Body-location** <br/>
 
 _Patient Assigned_ <br/>
-[Use Case 20:](#pa) US 06.01.01: **View Assigned Patients** <br/>
+[Use Case 18:](#pa) US 06.01.01: **View Assigned Patients** <br/>
 
 _Care Provider_ <br/>
-[Use Case 21:](#cp1) US 07.01.01: **Add Assigned Patients** <br/>
-[Use Case 22:](#cp2) US 07.01.02: **Browse Patient Problems** <br/>
+[Use Case 19:](#cp1) US 07.01.01: **Add Assigned Patients** <br/>
+[Use Case 20:](#cp2) US 07.01.02: **Browse Patient Problems** <br/>
+
+_Offline Behavior_ <br/>
+[Use Case 21:](#ob) US 08.01.01: **Add and Edit Problems Offline** <br/>
 
 _Photographs_ <br/>
-[Use Case 23:](#p1) US 02.06.01, 09.01.01, 09.01.02, & 09.03.01: **Add a Photo** <br/>
-[Use Case 24:](#p2) US 09.02.01: **View Photos** <br/>
+[Use Case 22:](#p1) US 02.06.01, 09.01.01, 09.01.02, & 09.03.01: **Add a Photo** <br/>
+[Use Case 23:](#p2) US 09.02.01: **View Photos** <br/>
 
 _Geo-location and Maps_ <br/>
-[Use Case 25:](#gl1) US 10.01.01: **Add a Geo Location to Record** <br/>
-[Use Case 26:](#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record** <br/>
+[Use Case 24:](#gl1) US 02.03.01 & 10.01.01: **Add a Geo Location to Record** <br/>
+[Use Case 25:](#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record** <br/>
 
 _Body-Locations_ <br/>
-[Use case 27:](#bl1) US 11.01.01, 11.02.01 & 11.03.01: **Add Body Location Photo(s)** <br/>
-[Use case 28:](#bl2) US 11.04.01: **See Body Location** <br/>
+[Use case 26:](#bl1) US 02.04.01, 11.01.01, 11.02.01 & 11.03.01: **Add Body Location Photo(s)** <br/>
+[Use case 27:](#bl2) US 11.04.01: **See Body Location** <br/>
 
 <a name="tb1"></a>
 <br/>
@@ -159,59 +160,25 @@ Use Case 7:
 
 |Type|Description|
 |----|-----------|
-|Addressed User Stories||
-|Name||
-|Actors||
-|Goal||
-|Trigger||
-|Precondition||
-|Postcondition||
-|Basic Flow||
+|Addressed User Stories|US 02.05.01|
+|Name|Add Title or Comment to Record|
+|Actors|Patient|
+|Goal|Supply optional spaces for patients to add comments and titles to their records|
+|Trigger|User presses "Add a Record" or "Edit Record"|
+|Precondition|Record must be in the process of being created, or already created|
+|Postcondition|Title and/or comment field is updated|
+|Basic Flow|1. System provides user with space to fill in a title and/or comment for their record<br/> 2. User fills these spaces as wanted, presses "Save"<br/> 3. System updates title and/or comment for record|
 |Alternative Flow||
-|Exceptions||
+|Exceptions|_User cancels_<br/> 2.1 User decides they do not want to update and presses "Cancel"<br/> 2.2 System discards changes and returns user to previous screen|
 
-<a name="rd7"></a>
+<a name="rd2"></a>
 <br/>
 Use Case 8:
 
 |Type|Description|
 |----|-----------|
-|Addressed User Stories||
-|Name||
-|Actors||
-|Goal||
-|Trigger||
-|Precondition||
-|Postcondition||
-|Basic Flow||
-|Alternative Flow||
-|Exceptions||
-
-<a name="rd8"></a>
-<br/>
-Use Case 9:
-
-|Type|Description|
-|----|-----------|
-|Addressed User Stories||
-|Name||
-|Actors||
-|Goal||
-|Trigger||
-|Precondition||
-|Postcondition||
-|Basic Flow||
-|Alternative Flow||
-|Exceptions||
-
-<a name="rd2"></a>
-<br/>
-Use Case 10:
-
-|Type|Description|
-|----|-----------|
 |Addressed User Stories|US 02.07.01, 07.01.03|
-|Name|Add Comment Records|
+|Name|Add Comment Records for Patient|
 |Actors|Care provider|
 |Goal|Care provider can add new comment records for the patient|
 |Trigger|User selects "Add comment" button|
@@ -224,7 +191,7 @@ Use Case 10:
 
 <a name="rd3"></a>
 <br/>
-Use Case 11:
+Use Case 9:
 
 |Type|Description|
 |----|-----------|
@@ -242,7 +209,7 @@ Use Case 11:
 
 <a name="rd4"></a>
 <br/>
-Use Case 12:
+Use Case 10:
 
 |Type|Description|
 |----|-----------|
@@ -259,7 +226,7 @@ Use Case 12:
 
 <a name="rd5"></a>
 <br/>
-Use Case 13:
+Use Case 11:
 
 |Type|Description|
 |----|-----------|
@@ -277,7 +244,7 @@ Use Case 13:
 
 <a name="up1"></a>
 <br/>
-Use Case 14:
+Use Case 12:
 
 |Type|Description|
 |----|-----------|
@@ -295,7 +262,7 @@ Use Case 14:
 
 <a name="up2"></a>
 <br/>
-Use Case 15:
+Use Case 13:
 
 |Type|Description|
 |----|-----------|
@@ -314,7 +281,7 @@ Use Case 15:
 
 <a name="up3"></a>
 <br/>
-Use Case 16:
+Use Case 14:
 
 |Type|Description|
 |----|-----------|
@@ -331,7 +298,7 @@ Use Case 16:
 
 <a name="s1"></a>
 <br/>
-Use Case 17:
+Use Case 15:
 
 |Type|Description|
 |----|-----------|
@@ -350,7 +317,7 @@ Use Case 17:
 
 <a name="s2"></a>
 <br/>
-Use Case 18:
+Use Case 16:
 
 |Type|Description|
 |----|-----------|
@@ -370,7 +337,7 @@ Use Case 18:
 
 <a name="s3"></a>
 <br/>
-Use Case 19:
+Use Case 17:
 
 |Type|Description|
 |----|-----------|
@@ -389,7 +356,7 @@ Use Case 19:
 
 <a name="pa"></a>
 <br/>
-Use Case 20:
+Use Case 18:
 
 |Type|Description|
 |----|-----------|
@@ -406,7 +373,7 @@ Use Case 20:
 
 <a name="cp1"></a>
 <br/>
-Use Case 21:
+Use Case 19:
 
 |Type|Description|
 |----|-----------|
@@ -423,7 +390,7 @@ Use Case 21:
 
 <a name="cp2"></a>
 <br/>
-Use Case 22:
+Use Case 20:
 
 |Type|Description|
 |----|-----------|
@@ -438,9 +405,26 @@ Use Case 22:
 |Alternative Flow||
 |Exceptions||
 
+<a name="ob"></a>
+<br/>
+Use Case 21:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 08.01.01|
+|Name|Add and Edit Problems Offline|
+|Actors|Patient|
+|Goal|Allow the user to update problems offline, and have these updates synchronized when user comes back online|
+|Trigger|User selects "Edit Problems" button|
+|Precondition|User must be offline, problem must exist|
+|Postcondition|Problem is updated locally and waits for connectivity to update on database|
+|Basic Flow|1. System presents user with problems screen<br/> 2. User adds new problem or edits existing one<br/> 3. System stores changes locally and notifies user that the changes with be made once connectivity is regained|
+|Alternative Flow||
+|Exceptions|_System unable to sync data_<br/> 1. System notifies user that and error has occurred and that the problem they added/edited will not be updated in the database|
+
 <a name="p1"></a>
 <br/>
-Use Case 23:
+Use Case 22:
 
 |Type|Description|
 |----|-----------|
@@ -458,7 +442,7 @@ Use Case 23:
 
 <a name="p2"></a>
 <br/>
-Use Case 24:
+Use Case 23:
 
 |Type|Description|
 |----|-----------|
@@ -475,11 +459,11 @@ Use Case 24:
 
 <a name="gl1"></a>
 <br/>
-Use Case 25:
+Use Case 24:
 
 |Type|Description|
 |----|-----------|
-|Addressed User Stories|US 10.01.01 |
+|Addressed User Stories|US 02.03.01, 10.01.01 |
 |Name|Add a Geo Location to Record|
 |Actors|Patients|
 |Goal|Patient can add new geolocation for a record|
@@ -492,7 +476,7 @@ Use Case 25:
 
 <a name="gl2"></a>
 <br/>
-Use Case 26:
+Use Case 25:
 
 |Type|Description|
 |----|-----------|
@@ -510,11 +494,11 @@ Use Case 26:
 
 <a name="bl1"></a>
 <br/>
-Use Case 27:
+Use Case 26:
 
 |Type|Description|
 |----|-----------|
-|Addressed User Stories|US 11.01.01, 11.02.01, 11.03.01|
+|Addressed User Stories|US 02.04.01, 11.01.01, 11.02.01, 11.03.01|
 |Name|Add Body Location Photo(s)|
 |Actors|Patient|
 |Goal|Create a reference to body locations for photos|
@@ -527,7 +511,7 @@ Use Case 27:
 
 <a name="bl2"></a>
 <br/>
-Use Case 28:
+Use Case 27:
 
 |Type|Description|
 |----|-----------|
