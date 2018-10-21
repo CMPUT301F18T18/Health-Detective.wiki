@@ -1,47 +1,47 @@
 # Use Cases
 
 _Task Basics_ <br/>
-[Use Case 1:](#tb1) US 01.01.01, 01.01.02, & 01.01.03: Create New Problem <br/>
-[Use Case 2:](#tb2) US 01.02.01: View List of Problems <br/>
-[Use Case 3:](#tb3) US 01.03.01: Edit Problem <br/>
-[Use Case 4:](#tb4) US 01.04.01: Delete Problem <br/>
-[Use Case 5:](#tb5) US 01.05.01 & 02.02.01: Add a Record <br/>
+[Use Case 1:](#tb1) US 01.01.01, 01.01.02, & 01.01.03: **Create New Problem** <br/>
+[Use Case 2:](#tb2) US 01.02.01: **View List of Problems** <br/>
+[Use Case 3:](#tb3) US 01.03.01: **Edit Problem** <br/>
+[Use Case 4:](#tb4) US 01.04.01: **Delete Problem** <br/>
+[Use Case 5:](#tb5) US 01.05.01 & 02.02.01: **Add a Record** <br/>
 
 _Record Details_ <br/>
-[Use Case 6:](#rd1) US 02.01.01: View All Records of a Problem  <br/>
-[Use Case 7:](#rd2) US 02.07.01 & 07.01.03: Add Comment Records  <br/>
-[Use Case 8:](#rd3) US 02.08.01: Add a Time-stamp <br/>
-[Use Case 9:](#rd4) US 02.09.01: Consistent Photo Technique <br/>
-[Use Case 10:](#rd5) US 02.10.01: Slideshow Mode <br/>
+[Use Case 6:](#rd1) US 02.01.01: **View All Records of a Problem**  <br/>
+[Use Case 7:](#rd2) US 02.07.01 & 07.01.03: **Add Comment Records**  <br/>
+[Use Case 8:](#rd3) US 02.08.01: **Add a Time-stamp** <br/>
+[Use Case 9:](#rd4) US 02.09.01: **Consistent Photo Technique** <br/>
+[Use Case 10:](#rd5) US 02.10.01: **Slideshow Mode** <br/>
 
 _User Profile_ <br/>
-[Use Case 11:](#up1) US 03.01.01, 03.01.02, 03.01.03: Create User Profile <br/>
-[Use Case 12:](#up2) US 03.02.01: Edit Profile Contact Information <br/>
-[Use Case 13:](#up3) US 03.03.01: Retrieve Contact Information from Username <br/>
+[Use Case 11:](#up1) US 03.01.01, 03.01.02, 03.01.03: **Create User Profile** <br/>
+[Use Case 12:](#up2) US 03.02.01: **Edit Profile Contact Information** <br/>
+[Use Case 13:](#up3) US 03.03.01: **Retrieve Contact Information from Username** <br/>
 
 _Searching_ <br/>
-[Use Case 14:](#s1) US 04.01.01: Search Problems <br/>
-[Use Case 15:](#s2) US 04.02.01: Search Problems by Geo-location <br/>
-[Use Case 16:](#s3) US 04.02.01: Search Problems by Body-location <br/>
+[Use Case 14:](#s1) US 04.01.01: **Search Problems** <br/>
+[Use Case 15:](#s2) US 04.02.01: **Search Problems by Geo-location** <br/>
+[Use Case 16:](#s3) US 04.02.01: **Search Problems by Body-location** <br/>
 
 _Patient Assigned_ <br/>
-[Use Case 17:](#pa) US 06.01.01: View Assigned Patients <br/>
+[Use Case 17:](#pa) US 06.01.01: **View Assigned Patients** <br/>
 
 _Care Provider_ <br/>
-[Use Case 18:](#cp1) US 07.01.01: Add Assigned Patients <br/>
-[Use Case 19:](#cp2) US 07.01.02: Browse Patient Problems <br/>
+[Use Case 18:](#cp1) US 07.01.01: **Add Assigned Patients** <br/>
+[Use Case 19:](#cp2) US 07.01.02: **Browse Patient Problems** <br/>
 
 _Photographs_ <br/>
-[Use Case 20:](#p1) US 09.01.01, 09.01.02, & 09.03.01: Add a Photo <br/>
-[Use Case 21:](#p2) US 09.02.01: View Photos <br/>
+[Use Case 20:](#p1) US 09.01.01, 09.01.02, & 09.03.01: **Add a Photo** <br/>
+[Use Case 21:](#p2) US 09.02.01: **View Photos** <br/>
 
 _Geo-location and Maps_ <br/>
-[Use Case 22:](#gl1) US 10.01.01: Add a Geo Location to Record <br/>
-[Use Case 23:](#gl2) US 10.02.01 & 10.03.01: View Geo Location for Record <br/>
+[Use Case 22:](#gl1) US 10.01.01: **Add a Geo Location to Record** <br/>
+[Use Case 23:](#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record** <br/>
 
 _Body-Locations_ <br/>
-[Use case 24:](#bl1) US 11.01.01, 11.02.01 & 11.03.01: Add Body Location Photo(s)<br/>
-[Use case 25:](#bl2) US 11.04.01: See Body Location<br/>
+[Use case 24:](#bl1) US 11.01.01, 11.02.01 & 11.03.01: **Add Body Location Photo(s)** <br/>
+[Use case 25:](#bl2) US 11.04.01: **See Body Location** <br/>
 
 <a name="tb1"></a>
 <br/>
