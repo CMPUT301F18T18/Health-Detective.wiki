@@ -25,15 +25,15 @@ _Searching_ <br/>
 [Use Case 16:](#s3) US 04.02.01: Search Problems by Body-location <br/>
 
 _Patient Assigned_ <br/>
-Use Case 17: US 06.01.01: View Assigned Patients <br/>
+[Use Case 17:](#pa) US 06.01.01: View Assigned Patients <br/>
 
 _Care Provider_ <br/>
-Use Case 18: US 07.01.01: Add Assigned Patients <br/>
-Use Case 19: US 07.01.02: Browse Patient Problems <br/>
+[Use Case 18:](#cp1) US 07.01.01: Add Assigned Patients <br/>
+[Use Case 19:](#cp2) US 07.01.02: Browse Patient Problems <br/>
 
 _Photographs_ <br/>
-Use Case 20: US 09.01.01, 09.01.02, & 09.03.01: Add a Photo <br/>
-Use Case 21: US 09.02.01: View Photos <br/>
+[Use Case 20:](#p1) US 09.01.01, 09.01.02, & 09.03.01: Add a Photo <br/>
+[Use Case 21:](#p2) US 09.02.01: View Photos <br/>
 
 _Geo-location and Maps_ <br/>
 Use Case 22: US 10.01.01: Add Geo Location to Record <br/>
@@ -191,16 +191,16 @@ Use Case 9:
 
 |Type|Description|
 |----|-----------|
-|Addressed User Stories||
-|Name||
-|Actors||
-|Goal||
-|Trigger||
-|Precondition||
-|Postcondition||
-|Basic Flow||
+|Addressed User Stories|US 02.09.01|
+|Name|Consistent Photo Technique|
+|Actors|Patient|
+|Goal|Provide a way for the user to be able to take consistent photos to show the evolution of a problem|
+|Trigger|Add a Record|
+|Precondition|Problem must already exist, old photo must be there |
+|Postcondition|Picture has been taken and correctly lines up with previous pictures|
+|Basic Flow|1. User clicks “add a photo to the record”<br/> 2. System  opens up camera and displays guiding lines<br/> 3. User takes photo<br/> 4. System confirms the user wants it<br/> 5. User adds photo|
 |Alternative Flow||
-|Exceptions||
+|Exceptions|4.1 There is no old photo in the system<br/> 4.2 System will just save the photo without comparing|
 
 <a name="rd5"></a>
 <br/>
@@ -332,6 +332,92 @@ Use Case 16:
 |Alternative Flow||
 |Exceptions||
 
+<a name="pa"></a>
+<br/>
+Use Case 17:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 06.01.01|
+|Name|View Assigned Patients|
+|Actors|Care Provider|
+|Goal|Display list of assigned patients|
+|Trigger|Sign in|
+|Precondition|Must be a care provider|
+|Postcondition|Care provider’s patients are displayed|
+|Basic Flow|1. Care provider signs into app<br/> 2. System opens list of assigned patients|
+|Alternative Flow||
+|Exceptions||
+
+<a name="cp1"></a>
+<br/>
+Use Case 18:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 07.01.01|
+|Name|Add Assigned Patients|
+|Actors|Care Provider|
+|Goal|Add new patient to assigned patients|
+|Trigger|"Add Patient" button|
+|Precondition|Must be a care provider|
+|Postcondition|Care provider assigned to patient|
+|Basic Flow|1. Care provider selects add patient<br/> 2. System prompts user to add patient information<br/> 3. Care provider adds patients information and clicks submit<br/> 4. System adds patient to Care providers list of patients|
+|Alternative Flow||
+|Exceptions|3.1 Care provider cancels addition of patient<br/> 3.2 Return to 1 |
+
+<a name="cp2"></a>
+<br/>
+Use Case 19:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 07.01.02|
+|Name|Browse patients problems|
+|Actors|Care Provider|
+|Goal|View patients problems|
+|Trigger|Select patient care provider wishes to browse|
+|Precondition|Must be a care provider, must be an assigned patient|
+|Postcondition|Patient’s problems are retrieved and displayed to the Care provider|
+|Basic Flow|1. User selects patient they wish to browse<br/> 2. System displays patients attributes|
+|Alternative Flow||
+|Exceptions||
+
+<a name="p1"></a>
+<br/>
+Use Case 20:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 02.06.01, US 09.01.01, US 09.01.02, US 09.03.01|
+|Name|Add a photo|
+|Actors|Patients|
+|Goal|Upload a photo to be attached to a specific record|
+|Trigger|US 01.05.01 (Add a Record), button|
+|Precondition|Record must exist|
+|Postcondition|Photo is attached to specific record|
+|Constraints|Maximum of 10 photos per record, maximum size of 65535 bytes|
+|Basic Flow|1. User indicates they wish to add a photo<br/> 2. System prompts for photo selection<br/> 3. User selects photo to add<br/> 4. System adds photo|
+|Alternative Flow||
+|Exceptions|_User cancels out_<br/> 1. System stops add photo procedure|
+
+<a name="p2"></a>
+<br/>
+Use Case 21:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|US 09.02.01|
+|Name|View Photos|
+|Actors|Patients, Care Provider|
+|Goal|View photos of a record|
+|Trigger|Click on a record|
+|Precondition|Record must be specified, photo must be added to specified record|
+|Postcondition|Photo appears|
+|Basic Flow|1. User indicates they wish to view a photo<br/> 2. System finds and displays photo<br/> 3. User exits photo|
+|Alternative Flow||
+|Exceptions||
+
 <a name="rd1"></a>
 <br/>
 Use Case 4:
@@ -348,3 +434,4 @@ Use Case 4:
 |Basic Flow||
 |Alternative Flow||
 |Exceptions||
+
