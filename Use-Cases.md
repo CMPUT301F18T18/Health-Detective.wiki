@@ -20,23 +20,24 @@ _User Profile_ <br/>
 [Use Case 13:](#up3) US 03.03.01: Retrieve Contact Information from Username <br/>
 
 _Searching_ <br/>
-Use Case 14: US 04.01.01: Search for Problems <br/>
-Use Case 15: US 04.02.01: ?????? <br/>
+[Use Case 14:](#s1) US 04.01.01: Search Problems <br/>
+[Use Case 15:](#s2) US 04.02.01: Search Problems by Geo-location <br/>
+[Use Case 16:](#s3) US 04.02.01: Search Problems by Body-location <br/>
 
 _Patient Assigned_ <br/>
-Use Case 16: US 06.01.01: View Assigned Patients <br/>
+Use Case 17: US 06.01.01: View Assigned Patients <br/>
 
 _Care Provider_ <br/>
-Use Case 17: US 07.01.01: Add Assigned Patients <br/>
-Use Case 18: US 07.01.02: Browse Patient Problems <br/>
+Use Case 18: US 07.01.01: Add Assigned Patients <br/>
+Use Case 19: US 07.01.02: Browse Patient Problems <br/>
 
 _Photographs_ <br/>
-Use Case 19: US 09.01.01, 09.01.02, & 09.03.01: Add a Photo <br/>
-Use Case 20: US 09.02.01: View Photos <br/>
+Use Case 20: US 09.01.01, 09.01.02, & 09.03.01: Add a Photo <br/>
+Use Case 21: US 09.02.01: View Photos <br/>
 
 _Geo-location and Maps_ <br/>
-Use Case 21: US 10.01.01: Add Geo Location to Record <br/>
-Use Case 22: US 10.02.01 & 10.03.01: View Geo Location for Record <br/>
+Use Case 22: US 10.01.01: Add Geo Location to Record <br/>
+Use Case 23: US 10.02.01 & 10.03.01: View Geo Location for Record <br/>
 
 _Body-Locations_ <br/>
 TBD 
@@ -270,6 +271,64 @@ Use Case 13:
 |Precondition|Other user’s username is shown to current user|
 |Postcondition|On success, contact information from username is retrieved and displayed|
 |Basic Flow|1. System retrieves and displays the contact information of the selected username<br/> 2. User selects back button<br/> 3. System brings user back to previous screen|
+|Alternative Flow||
+|Exceptions||
+
+<a name="s1"></a>
+<br/>
+Use Case 14:
+
+|Type|Description|
+|----|-----------|
+|Addresses User Stories|US 04.01.01|
+|Name|Search Problems|
+|Actors|Patient, Care provider|
+|Goal|Displays the list of problems associated with the logged in user containing all keywords, displaying results in order of descending date|
+|Trigger|Search button is clicked|
+|Precondition|User must be logged in|
+|Postcondition|List of Problems containing all keywords|
+|Constraints|1. Keywords must be a single word<br/> 2. Keywords cannot be larger than 100 characters|
+|Basic Flow|1. Search icon in top bar is selected<br/> 2. Search box expands<br/> 3. Keywords are entered via a text-box<br/> 4. “Search” button is pressed<br/> 5. Problems are retrieved<br/> 6. Problems are displayed with Use Case 2<br/>|
+|Alternative Flow||
+|Exceptions||
+
+
+<a name="s2"></a>
+<br/>
+Use Case 15:
+
+|Type|Description|
+|----|-----------|
+|Addresses User Stories|US 04.02.01|
+|Name|Search Problems by Geo-location|
+|Actors|Patient, Care provider|
+|Goal|Displays the list of problems associated with the logged in user containing all keywords, displaying results in order of ascending distance from selected geolocation|
+|Trigger|Search button is clicked and sort by geolocation is selected|
+|Precondition|User must be logged in|
+|Postcondition|List of Problems containing all keywords, sorted by ascending distance from selected geolocation|
+|Extends|[Use Case 14:](#s1)|
+|Constraints|1. Keywords must be a single word<br/> 2. Keywords cannot be larger than 100 characters|
+|Basic Flow|1. Search icon in top bar is selected<br/> 2. Search box expands<br/> 3. Keywords are entered via a text-box<br/> 4. “Search” button is pressed<br/> 5. Sort by geolocation button is pressed<br/> 6. Geolocation is selected by dialog<br/> 7. Problems are retrieved<br/> 8. Problems are displayed with Use Case 2<br/>|
+|Alternative Flow||
+|Exceptions||
+
+
+<a name="s3"></a>
+<br/>
+Use Case 16:
+
+|Type|Description|
+|----|-----------|
+|Addresses User Stories|US 04.02.01|
+|Name|Search Problems by Body Location|
+|Actors|Patient, Care provider|
+|Goal|Displays the list of problems associated with the logged in user containing all keywords, displaying results in order of ascending distance from selected body location|
+|Trigger|Search button is clicked and sort by body part is selected|
+|Precondition|User must be logged in|
+|Postcondition|List of Problems containing all keywords, in order of ascending distance from selected body part|
+|Extends|[Use Case 14:](#s1)|
+|Constraints|1. Keywords must be a single word<br/> 2. Keywords cannot be larger than 100 characters|
+|Basic Flow|1. Search icon in top bar is selected<br/> 2. Search box expands<br/> 3. Keywords are entered via a text-box<br/> 4. “Search” button is pressed<br/> 5. Sort by body location button is pressed<br/> 6. Body location is selected by dialog<br/> 7. Problems are retrieved<br/> 8. Problems are displayed with Use Case 2<br/>|
 |Alternative Flow||
 |Exceptions||
 
