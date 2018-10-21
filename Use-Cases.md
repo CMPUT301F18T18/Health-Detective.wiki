@@ -219,27 +219,9 @@ Use Case 10:
 |Alternative Flow||
 |Exceptions|_There are no photos added in the record_<br/> 2.1 System alerts the user there are no photos for slideshow mode<br/> 2.2 System exits out of slideshow mode<br/> _User gets to end photo_<br/> 4.1 System stays on last photo and doesn’t move again<br/> 4.2 Go to 3|
 
-
-<a name="rd1"></a>
-<br/>
-Use Case 6:
-
-|Type|Description|
-|----|-----------|
-|Addressed User Stories||
-|Name||
-|Actors||
-|Goal||
-|Trigger||
-|Precondition||
-|Postcondition||
-|Basic Flow||
-|Alternative Flow||
-|Exceptions||
-
 <a name="up1"></a>
 <br/>
-Use Case 12:
+Use Case 11:
 
 |Type|Description|
 |----|-----------|
@@ -257,7 +239,7 @@ Use Case 12:
 
 <a name="up2"></a>
 <br/>
-Use Case 13:
+Use Case 12:
 
 |Type|Description|
 |----|-----------|
@@ -276,7 +258,7 @@ Use Case 13:
 
 <a name="up3"></a>
 <br/>
-Use Case 14:
+Use Case 13:
 
 |Type|Description|
 |----|-----------|
@@ -288,5 +270,22 @@ Use Case 14:
 |Precondition|Other user’s username is shown to current user|
 |Postcondition|On success, contact information from username is retrieved and displayed|
 |Basic Flow|1. System retrieves and displays the contact information of the selected username<br/> 2. User selects back button<br/> 3. System brings user back to previous screen|
+|Alternative Flow||
+|Exceptions||
+
+<a name="rd1"></a>
+<br/>
+Use Case 4:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories||
+|Name||
+|Actors||
+|Goal||
+|Trigger||
+|Precondition||
+|Postcondition||
+|Basic Flow||
 |Alternative Flow||
 |Exceptions||
