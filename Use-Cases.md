@@ -36,7 +36,7 @@ _Photographs_ <br/>
 [Use Case 21:](#p2) US 09.02.01: View Photos <br/>
 
 _Geo-location and Maps_ <br/>
-[Use Case 22:](#gl1) US 10.01.01: Add Geo Location to Record <br/>
+[Use Case 22:](#gl1) US 10.01.01: Add a Geo Location to Record <br/>
 [Use Case 23:](#gl2) US 10.02.01 & 10.03.01: View Geo Location for Record <br/>
 
 _Body-Locations_ <br/>
@@ -426,7 +426,7 @@ Use Case 22:
 |Type|Description|
 |----|-----------|
 |Addressed User Stories|US 10.01.01 |
-|Name|Add Geo Location to Record|
+|Name|Add a Geo Location to Record|
 |Actors|Patients|
 |Goal|Patient can add new geolocation for a record|
 |Trigger|User click on the displayed map|
