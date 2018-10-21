@@ -117,6 +117,7 @@ Use Case 4:
 |Basic Flow|1. User selects “delete” on desired problem<br/> 2. System prompts users to confirm deletion<br/> 3. User confirms deletion<br/> 4. System removes problem from users collection of problems|
 |Alternative Flow||
 |Exceptions|3. User declines deletion<br/> 3.1 Return to 1|
+|Related Artifacts| [Use case 3](#tb3)|
 
 <a name="tb5"></a>
 <br/>
