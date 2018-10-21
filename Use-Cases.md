@@ -9,39 +9,42 @@ _Task Basics_ <br/>
 
 _Record Details_ <br/>
 [Use Case 6:](#rd1) US 02.01.01: **View All Records of a Problem**  <br/>
-[Use Case 7:](#rd2) US 02.07.01 & 07.01.03: **Add Comment Records**  <br/>
-[Use Case 8:](#rd3) US 02.08.01: **Add a Time-stamp** <br/>
-[Use Case 9:](#rd4) US 02.09.01: **Consistent Photo Technique** <br/>
-[Use Case 10:](#rd5) US 02.10.01: **Slideshow Mode** <br/>
+[Use Case 7:](#rd6) US 02.03.01: **Add Geo-location to Record**  <br/>
+[Use Case 8:](#rd7) US 02.04.01: **Add Body location to Record**  <br/>
+[Use Case 9:](#rd8) US 02.05.01: **Add Title and Comment to Record**  <br/>
+[Use Case 10:](#rd2) US 02.07.01 & 07.01.03: **Add Comment Records**  <br/>
+[Use Case 11:](#rd3) US 02.08.01: **Add a Time-stamp** <br/>
+[Use Case 12:](#rd4) US 02.09.01: **Consistent Photo Technique** <br/>
+[Use Case 13:](#rd5) US 02.10.01: **Slideshow Mode** <br/>
 
 _User Profile_ <br/>
-[Use Case 11:](#up1) US 03.01.01, 03.01.02, 03.01.03: **Create User Profile** <br/>
-[Use Case 12:](#up2) US 03.02.01: **Edit Profile Contact Information** <br/>
-[Use Case 13:](#up3) US 03.03.01: **Retrieve Contact Information from Username** <br/>
+[Use Case 14:](#up1) US 03.01.01, 03.01.02, 03.01.03: **Create User Profile** <br/>
+[Use Case 15:](#up2) US 03.02.01: **Edit Profile Contact Information** <br/>
+[Use Case 16:](#up3) US 03.03.01: **Retrieve Contact Information from Username** <br/>
 
 _Searching_ <br/>
-[Use Case 14:](#s1) US 04.01.01: **Search Problems** <br/>
-[Use Case 15:](#s2) US 04.02.01: **Search Problems by Geo-location** <br/>
-[Use Case 16:](#s3) US 04.02.01: **Search Problems by Body-location** <br/>
+[Use Case 17:](#s1) US 04.01.01: **Search Problems** <br/>
+[Use Case 18:](#s2) US 04.02.01: **Search Problems by Geo-location** <br/>
+[Use Case 19:](#s3) US 04.02.01: **Search Problems by Body-location** <br/>
 
 _Patient Assigned_ <br/>
-[Use Case 17:](#pa) US 06.01.01: **View Assigned Patients** <br/>
+[Use Case 20:](#pa) US 06.01.01: **View Assigned Patients** <br/>
 
 _Care Provider_ <br/>
-[Use Case 18:](#cp1) US 07.01.01: **Add Assigned Patients** <br/>
-[Use Case 19:](#cp2) US 07.01.02: **Browse Patient Problems** <br/>
+[Use Case 21:](#cp1) US 07.01.01: **Add Assigned Patients** <br/>
+[Use Case 22:](#cp2) US 07.01.02: **Browse Patient Problems** <br/>
 
 _Photographs_ <br/>
-[Use Case 20:](#p1) US 02.06.01, 09.01.01, 09.01.02, & 09.03.01: **Add a Photo** <br/>
-[Use Case 21:](#p2) US 09.02.01: **View Photos** <br/>
+[Use Case 23:](#p1) US 02.06.01, 09.01.01, 09.01.02, & 09.03.01: **Add a Photo** <br/>
+[Use Case 24:](#p2) US 09.02.01: **View Photos** <br/>
 
 _Geo-location and Maps_ <br/>
-[Use Case 22:](#gl1) US 10.01.01: **Add a Geo Location to Record** <br/>
-[Use Case 23:](#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record** <br/>
+[Use Case 25:](#gl1) US 10.01.01: **Add a Geo Location to Record** <br/>
+[Use Case 26:](#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record** <br/>
 
 _Body-Locations_ <br/>
-[Use case 24:](#bl1) US 11.01.01, 11.02.01 & 11.03.01: **Add Body Location Photo(s)** <br/>
-[Use case 25:](#bl2) US 11.04.01: **See Body Location** <br/>
+[Use case 27:](#bl1) US 11.01.01, 11.02.01 & 11.03.01: **Add Body Location Photo(s)** <br/>
+[Use case 28:](#bl2) US 11.04.01: **See Body Location** <br/>
 
 <a name="tb1"></a>
 <br/>
@@ -150,9 +153,60 @@ Use Case 6:
 |Alternative Flow||
 |Exceptions||
 
-<a name="rd2"></a>
+<a name="rd6"></a>
 <br/>
 Use Case 7:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories||
+|Name||
+|Actors||
+|Goal||
+|Trigger||
+|Precondition||
+|Postcondition||
+|Basic Flow||
+|Alternative Flow||
+|Exceptions||
+
+<a name="rd7"></a>
+<br/>
+Use Case 8:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories||
+|Name||
+|Actors||
+|Goal||
+|Trigger||
+|Precondition||
+|Postcondition||
+|Basic Flow||
+|Alternative Flow||
+|Exceptions||
+
+<a name="rd8"></a>
+<br/>
+Use Case 9:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories||
+|Name||
+|Actors||
+|Goal||
+|Trigger||
+|Precondition||
+|Postcondition||
+|Basic Flow||
+|Alternative Flow||
+|Exceptions||
+
+<a name="rd2"></a>
+<br/>
+Use Case 10:
 
 |Type|Description|
 |----|-----------|
@@ -170,7 +224,7 @@ Use Case 7:
 
 <a name="rd3"></a>
 <br/>
-Use Case 8:
+Use Case 11:
 
 |Type|Description|
 |----|-----------|
@@ -188,7 +242,7 @@ Use Case 8:
 
 <a name="rd4"></a>
 <br/>
-Use Case 9:
+Use Case 12:
 
 |Type|Description|
 |----|-----------|
@@ -205,7 +259,7 @@ Use Case 9:
 
 <a name="rd5"></a>
 <br/>
-Use Case 10:
+Use Case 13:
 
 |Type|Description|
 |----|-----------|
@@ -223,7 +277,7 @@ Use Case 10:
 
 <a name="up1"></a>
 <br/>
-Use Case 11:
+Use Case 14:
 
 |Type|Description|
 |----|-----------|
@@ -241,7 +295,7 @@ Use Case 11:
 
 <a name="up2"></a>
 <br/>
-Use Case 12:
+Use Case 15:
 
 |Type|Description|
 |----|-----------|
@@ -260,7 +314,7 @@ Use Case 12:
 
 <a name="up3"></a>
 <br/>
-Use Case 13:
+Use Case 16:
 
 |Type|Description|
 |----|-----------|
@@ -277,7 +331,7 @@ Use Case 13:
 
 <a name="s1"></a>
 <br/>
-Use Case 14:
+Use Case 17:
 
 |Type|Description|
 |----|-----------|
@@ -296,7 +350,7 @@ Use Case 14:
 
 <a name="s2"></a>
 <br/>
-Use Case 15:
+Use Case 18:
 
 |Type|Description|
 |----|-----------|
@@ -316,7 +370,7 @@ Use Case 15:
 
 <a name="s3"></a>
 <br/>
-Use Case 16:
+Use Case 19:
 
 |Type|Description|
 |----|-----------|
@@ -335,7 +389,7 @@ Use Case 16:
 
 <a name="pa"></a>
 <br/>
-Use Case 17:
+Use Case 20:
 
 |Type|Description|
 |----|-----------|
@@ -352,7 +406,7 @@ Use Case 17:
 
 <a name="cp1"></a>
 <br/>
-Use Case 18:
+Use Case 21:
 
 |Type|Description|
 |----|-----------|
@@ -369,7 +423,7 @@ Use Case 18:
 
 <a name="cp2"></a>
 <br/>
-Use Case 19:
+Use Case 22:
 
 |Type|Description|
 |----|-----------|
@@ -386,7 +440,7 @@ Use Case 19:
 
 <a name="p1"></a>
 <br/>
-Use Case 20:
+Use Case 23:
 
 |Type|Description|
 |----|-----------|
@@ -404,7 +458,7 @@ Use Case 20:
 
 <a name="p2"></a>
 <br/>
-Use Case 21:
+Use Case 24:
 
 |Type|Description|
 |----|-----------|
@@ -421,7 +475,7 @@ Use Case 21:
 
 <a name="gl1"></a>
 <br/>
-Use Case 22:
+Use Case 25:
 
 |Type|Description|
 |----|-----------|
@@ -438,7 +492,7 @@ Use Case 22:
 
 <a name="gl2"></a>
 <br/>
-Use Case 23:
+Use Case 26:
 
 |Type|Description|
 |----|-----------|
@@ -456,7 +510,7 @@ Use Case 23:
 
 <a name="bl1"></a>
 <br/>
-Use Case 24:
+Use Case 27:
 
 |Type|Description|
 |----|-----------|
@@ -473,7 +527,7 @@ Use Case 24:
 
 <a name="bl2"></a>
 <br/>
-Use Case 25:
+Use Case 28:
 
 |Type|Description|
 |----|-----------|
@@ -487,21 +541,3 @@ Use Case 25:
 |Basic Flow|1. User selects body location (on drawing) to view images relating to that body part<br/> 2. System brings up all body location photos related to the selected part<br/> 3. User selects body location photo<br/> 4. System displays photo along with where the problem occurs on the photo|
 |Alternative Flow||
 |Exceptions||
-
-<a name="rd1"></a>
-<br/>
-Use Case 4:
-
-|Type|Description|
-|----|-----------|
-|Addressed User Stories||
-|Name||
-|Actors||
-|Goal||
-|Trigger||
-|Precondition||
-|Postcondition||
-|Basic Flow||
-|Alternative Flow||
-|Exceptions||
-
