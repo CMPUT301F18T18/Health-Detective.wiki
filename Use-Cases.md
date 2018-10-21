@@ -333,7 +333,7 @@ Use Case 16:
 |Trigger|Search button is clicked and sort by geolocation is selected|
 |Precondition|User must be logged in|
 |Postcondition|List of Problems containing all keywords, sorted by ascending distance from selected geolocation|
-|Extends|[Use Case 14:](#s1)|
+|Extends|[Use Case 14](#s1)|
 |Constraints|1. Keywords must be a single word<br/> 2. Keywords cannot be larger than 100 characters|
 |Basic Flow|1. Search icon in top bar is selected<br/> 2. Search box expands<br/> 3. Keywords are entered via a text-box<br/> 4. “Search” button is pressed<br/> 5. Sort by geolocation button is pressed<br/> 6. Geolocation is selected by dialog<br/> 7. Problems are retrieved<br/> 8. Problems are displayed with Use Case 2<br/>|
 |Alternative Flow||
@@ -353,7 +353,7 @@ Use Case 17:
 |Trigger|Search button is clicked and sort by body part is selected|
 |Precondition|User must be logged in|
 |Postcondition|List of Problems containing all keywords, in order of ascending distance from selected body part|
-|Extends|[Use Case 14:](#s1)|
+|Extends|[Use Case 14](#s1)|
 |Constraints|1. Keywords must be a single word<br/> 2. Keywords cannot be larger than 100 characters|
 |Basic Flow|1. Search icon in top bar is selected<br/> 2. Search box expands<br/> 3. Keywords are entered via a text-box<br/> 4. “Search” button is pressed<br/> 5. Sort by body location button is pressed<br/> 6. Body location is selected by dialog<br/> 7. Problems are retrieved<br/> 8. Problems are displayed with Use Case 2<br/>|
 |Alternative Flow||
