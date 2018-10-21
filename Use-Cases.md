@@ -226,7 +226,7 @@ Use Case 10:
 |Postcondition|Picture has been taken and correctly lines up with previous pictures|
 |Basic Flow|1. User clicks “add a photo to the record”<br/> 2. System  opens up camera and displays guiding lines<br/> 3. User takes photo<br/> 4. System confirms the user wants it<br/> 5. User adds photo|
 |Alternative Flow||
-|Exceptions|4.1 There is no old photo in the system<br/> 4.2 System will just save the photo without comparing|
+|Exceptions|_There is no old photo in the system_<br/> 4.1 System will just save the photo without comparing|
 
 <a name="rd5"></a>
 <br/>
