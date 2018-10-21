@@ -209,6 +209,7 @@ Use Case 9:
 |Basic Flow|1. User clicks Add a Record<br/> 2. System prompts user to add a time<br/> 3. User picks a time to be attached to the record and hits add button<br/> 4. Systems adds chosen time to the record|
 |Alternative Flow||
 |Exceptions|_User does not choose time_<br/> 3.1 System stays with dialog time picker open until user chooses time<br/> 3.1 (or) system adds a default time in (current time)<br/> 3.2 Go back to 3|
+|Related Artifact|[Use case 5](#tb5)|
 
 <a name="rd4"></a>
 <br/>
