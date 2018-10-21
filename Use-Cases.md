@@ -32,7 +32,7 @@ _Care Provider_ <br/>
 [Use Case 19:](#cp2) US 07.01.02: **Browse Patient Problems** <br/>
 
 _Photographs_ <br/>
-[Use Case 20:](#p1) US 09.01.01, 09.01.02, & 09.03.01: **Add a Photo** <br/>
+[Use Case 20:](#p1) US 02.06.01, 09.01.01, 09.01.02, & 09.03.01: **Add a Photo** <br/>
 [Use Case 21:](#p2) US 09.02.01: **View Photos** <br/>
 
 _Geo-location and Maps_ <br/>
