@@ -172,6 +172,7 @@ Use Case 7:
 |Basic Flow|1. System provides user with space to fill in a title and/or comment for their record<br/> 2. User fills these spaces as wanted, presses "Save"<br/> 3. System updates title and/or comment for record|
 |Alternative Flow||
 |Exceptions|_User cancels_<br/> 2.1 User decides they do not want to update and presses "Cancel"<br/> 2.2 System discards changes and returns user to previous screen|
+|Related Artifact|[Use case 5](#tb5)|
 
 <a name="rd2"></a>
 <br/>
