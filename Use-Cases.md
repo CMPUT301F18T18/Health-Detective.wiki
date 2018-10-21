@@ -419,6 +419,7 @@ Use Case 21:
 |Trigger|User selects "Edit Problems" button|
 |Precondition|User must be offline, problem must exist|
 |Postcondition|Problem is updated locally and waits for connectivity to update on database|
+|Includes|[Use case 1](#tb1), [Use case 3](#tb3), [Use case 4](#tb4)|
 |Basic Flow|1. System presents user with problems screen<br/> 2. User adds new problem or edits existing one<br/> 3. System stores changes locally and notifies user that the changes with be made once connectivity is regained|
 |Alternative Flow||
 |Exceptions|_System unable to sync data_<br/> 1. System notifies user that and error has occurred and that the problem they added/edited will not be updated in the database|
