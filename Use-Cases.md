@@ -11,7 +11,7 @@ _Record Details_ <br/>
 [Use Case 6:](#rd1) US 02.01.01: View All Records of a Problem  <br/>
 [Use Case 7:](#rd2) US 02.07.01 & 07.01.03: Add Comment Records  <br/>
 [Use Case 8:](#rd3) US 02.08.01: Add a Timestamp <br/>
-[Use Case 9:](#rd4) US 02.09.01: Reminder to Take Photo of Area <br/>
+[Use Case 9:](#rd4) US 02.09.01: ... <br/>
 [Use Case 10:](#rd5) US 02.10.01: Slideshow Mode <br/>
 
 _User Profile_ <br/>
