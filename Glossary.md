@@ -19,3 +19,4 @@ These are the basic functionalities of different parts of our program.
 
 # Licensing Information
 
+The open source license that we are using for our project is the **Apache License Version 2.0**, January 2004.
