@@ -1,1 +1,2 @@
-Welcome to the Health-Detective wiki!
+# Welcome to the Health-Detective wiki!
+
