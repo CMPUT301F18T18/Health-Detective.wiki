@@ -391,7 +391,7 @@ Use Case 19:
 |Postcondition|Care provider assigned to patient|
 |Basic Flow|1. Care provider selects add patient<br/> 2. System prompts user to add patient information<br/> 3. Care provider adds patients information and clicks submit<br/> 4. System adds patient to Care providers list of patients|
 |Alternative Flow||
-|Exceptions|3.1 Care provider cancels addition of patient<br/> 3.2 Return to 1 |
+|Exceptions|_Care provider cancels addition of patient_<br/> 3.1 Return to 1 |
 
 <a name="cp2"></a>
 <br/>
