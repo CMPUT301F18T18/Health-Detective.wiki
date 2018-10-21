@@ -15,3 +15,7 @@ These are the basic functionalities of different parts of our program.
 * **Record** -  A record is specific document that is meant to keep track of a patient's problem as it progresses. A record can consist of multiple photos with associated body-location photos, a title, comments,  geo-locations, and time-stamps.
 * **Body-location Photos** - A "paper-doll cutout" version of a human body that allows users to pinpoint the location of a problem that they are having.
 * **Geo-Location** - A pin on a map that indicates where a particular problem occurred.
+
+
+# Licensing Information
+
