@@ -260,6 +260,7 @@ Use Case 12:
 |Precondition|Open the app, not signed up|
 |Postcondition|On success, user profile is created|
 |Constraints|UserID must be unique, minimum length for UserID must be 8 characters, contact information must include a phone number and email address|
+|Includes|Edit Profile Contact Information ([Use case 33](#up2))|
 |Basic Flow|1. System prompts user with a sign up screen with space to fill in UserID, email address, phone number, and whether they are a patient or care provider <br/>2. User fills in UserID, email address, phone number, and their role. They then press the “Sign up” button <br/>3. System notifies user that account has successfully been created, and brings them to the main screen with them already logged in|
 |Alternative Flow|_User Cancels_<br/> 1. System prompts user with a sign up screen with space to fill in UserID, email address, phone number, and whether they are a patient or care provider<br/> 2. User chooses “Cancel” option<br/> 3. System brings user back to main login screen|
 |Exceptions|_Invalid information input_<br/> 2.1.1. User chooses the “Sign up” option<br/> 2.1.2. System indicates any incorrect fields<br/> 2.1.3. User edits incorrect fields and returns to step 2<br/>_Username not unique_<br/> 2.2.1. User chooses the “Sign up” option<br/> 2.2.2. System informs the user that the username is not unique, and asks them to try another<br/> 2.2.3. User edit username and returns to step 2|
