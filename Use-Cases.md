@@ -275,10 +275,10 @@ Use Case 13:
 |Precondition|User Profile has been created, and is logged in|
 |Postcondition|On success, contact information has been changed, within constraints|
 |Constraints|Email address and phone number must be valid|
-|Related Artifacts|US 03.01.01, US 03.01.03|
 |Basic Flow|1. System prompts user with space to edit their contact information<br/> 2. User enters new contact information and selects “Save”<br/> 3. System indicates that contact information has been altered and returns to main screen|
 |Alternative Flow|_User Cancels_<br/> 1. System prompts user with space to edit their contact information<br/> 2 User presses the back button<br/> 3. System brings user back to previous screen without altering contact information|
 |Exceptions|_Contact information is invalid_<br/> 2.1. User chooses the “Save” option<br/> 2.1. System indicates any incorrect fields<br/> 2.1. User edits incorrect fields and returns to step 2|
+|Related Artifacts|[Use case 12](#up1)|
 
 <a name="up3"></a>
 <br/>
