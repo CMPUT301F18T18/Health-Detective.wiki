@@ -1,8 +1,5 @@
 # Release Plan
 
-![](https://i.imgur.com/tSGKkGs.png)
-
-
 ## Major Release Planned Features
 
 *Full list of features planned to be fully implemented on release*
@@ -131,3 +128,43 @@
 [Use case 26:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl1) US 02.04.01, 11.01.01, 11.02.01 & 11.03.01: **Add Body Location Photo(s)**
 
 [Use case 27:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl2) US 11.04.01: **See Body Location**
+
+# Schedule
+
+![](https://i.imgur.com/tSGKkGs.png)
+
+|  **Task** | **Start Date** | **Duration (days)** | **Status** |
+|  :------: | :------: | :------: | :------: |
+|  **V1.0.0** | Fri Nov 02 2018 | 17 | Upcoming |
+|  **V2.0.0** | Tue Nov 20 2018 | 13 | Upcoming |
+|  **V0.1.0** | Fri Nov 02 2018 | 7 | Upcoming |
+|  **V0.2.0** | Sat Nov 10 2018 | 7 | Upcoming |
+|  **V1.1.0** | Sat Nov 17 2018 | 7 | Upcoming |
+|  **V1.2.0** | Sat Nov 24 2018 | 7 | Upcoming |
+|  **Use Case 1** | Mon Nov 05 2018  | 4 | Upcoming |
+|  **Use Case 2** | Fri Nov 02 2018  | 4 | Upcoming |
+|  **Use Case 3** | Mon Nov 05 2018  | 7 | Upcoming |
+|  **Use Case 4** | Fri Nov 09 2018  | 1 | Upcoming |
+|  **Use Case 5** | Wed Nov 07 2018  | 2 | Upcoming |
+|  **Use Case 6** | Fri Nov 09 2018  | 4 | Upcoming |
+|  **Use Case 7** | Sun Nov 11 2018  | 3 | Upcoming |
+|  **Use Case 8** | Mon Nov 12 2018  | 3 | Upcoming |
+|  **Use Case 9** | Fri Nov 09 2018  | 1 | Upcoming |
+|  **Use Case 10** | Fri Nov 09 2018 | 8 | Upcoming |
+|  **Use Case 11** | Mon Nov 12 2018 | 6 | Upcoming |
+|  **Use Case 12** | Fri Nov 02 2018 | 1 | Upcoming |
+|  **Use Case 13** | Fri Nov 02 2018 | 2 | Upcoming |
+|  **Use Case 14** | Sat Nov 03 2018 | 3 | Upcoming |
+|  **Use Case 15** | Mon Nov 12 2018 | 3 | Upcoming |
+|  **Use Case 16** | Tue Nov 20 2018 | 7 | Upcoming |
+|  **Use Case 17** | Wed Nov 21 2018 | 7 | Upcoming |
+|  **Use Case 18** | Tue Nov 20 2018 | 3 | Upcoming |
+|  **Use Case 19** | Fri Nov 23 2018 | 1 | Upcoming |
+|  **Use Case 20** | Sat Nov 24 2018 | 1 | Upcoming |
+|  **Use Case 21** | Fri Nov 02 2018 | 22 | Upcoming |
+|  **Use Case 22** | Wed Nov 07 2018 | 7 | Upcoming |
+|  **Use Case 23** | Sat Nov 10 2018 | 7 | Upcoming |
+|  **Use Case 24** | Wed Nov 07 2018 | 10 | Upcoming |
+|  **Use Case 25** | Tue Nov 13 2018 | 7 | Upcoming |
+|  **Use Case 26** | Tue Nov 20 2018 | 10 | Upcoming |
+|  **Use Case 27** | Mon Nov 26 2018 | 4 | Upcoming |
