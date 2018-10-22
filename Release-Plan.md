@@ -155,7 +155,7 @@
 
 <a name="sch"></a>
 <br/>
-# Schedule
+## Schedule
 
 ![](https://i.imgur.com/tSGKkGs.png)
 
@@ -182,8 +182,8 @@
 |  **[Use Case 13](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up2)** | Fri Nov 02 2018 | 2 | Upcoming |
 |  **[Use Case 14](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up3)** | Sat Nov 03 2018 | 3 | Upcoming |
 |  **[Use Case 15](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s1)** | Mon Nov 12 2018 | 3 | Upcoming |
-|  **[Use Case 16:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s2)** | Tue Nov 20 2018 | 7 | Upcoming |
-|  **[Use Case 17:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s3)** | Wed Nov 21 2018 | 7 | Upcoming |
+|  **[Use Case 16](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s2)** | Tue Nov 20 2018 | 7 | Upcoming |
+|  **[Use Case 17](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s3)** | Wed Nov 21 2018 | 7 | Upcoming |
 |  **[Use Case 18](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#pa)** | Tue Nov 20 2018 | 3 | Upcoming |
 |  **[Use Case 19](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#cp1)** | Fri Nov 23 2018 | 1 | Upcoming |
 |  **[Use Case 20](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#cp2)** | Sat Nov 24 2018 | 1 | Upcoming |
