@@ -23,7 +23,7 @@ _User Profile_ <br/>
 _Searching_ <br/>
 [Use Case 15:](#s1) US 04.01.01: **Search Problems** <br/>
 [Use Case 16:](#s2) US 04.02.01: **Search Problems by Geo-location** <br/>
-[Use Case 17:](#s3) US 04.02.01: **Search Problems by Body-location** <br/>
+[Use Case 17:](#s3) US 04.03.01: **Search Problems by Body-location** <br/>
 
 _Patient Assigned_ <br/>
 [Use Case 18:](#pa) US 06.01.01: **View Assigned Patients** <br/>
@@ -346,7 +346,7 @@ Use Case 17:
 
 |Type|Description|
 |----|-----------|
-|Addresses User Stories|US 04.02.01|
+|Addresses User Stories|US 04.03.01|
 |Name|Search Problems by Body Location|
 |Actors|Patient, Care provider|
 |Goal|Displays the list of problems associated with the logged in user containing all keywords, displaying results in order of ascending distance from selected body location|
