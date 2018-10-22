@@ -17,6 +17,10 @@ These are the basic functionalities of different parts of our program.
 * **Geo-Location** - A pin on a map that indicates where a particular problem occurred.
 
 
-# Licensing Information
+## Licensing Information
 
 The open source license that we are using for our project is the **Apache License Version 2.0**, January 2004.
+
+## External References
+
+https://github.com/CMPUT301W18T17/TheProfessionals - This is a link to a previous project done in CMPUT301 that we pulled a lot of helpful ideas and formatting from.
