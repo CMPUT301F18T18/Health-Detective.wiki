@@ -9,15 +9,6 @@
 
 ### v1.0.0 (*Project Part 4*)
 
-#### New 
-*Not a part of a former minor release*
-
-[Use Case 11:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd5) US 02.10.01: **Slideshow Mode**
-
-[Use Case 25:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record**
-
-#### Old
-
 [Use Case 1:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb1) US 01.01.01, 01.01.02, & 01.01.03: **Create New Problem**
 
 [Use Case 2:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb2) US 01.02.01: **View List of Problems**
@@ -37,6 +28,8 @@
 [Use Case 9:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd3) US 02.08.01: **Add a Time-stamp**
 
 [Use Case 10:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd4) US 02.09.01: **Consistent Photo Technique**
+
+[Use Case 11:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd5) US 02.10.01: **Slideshow Mode**
 
 [Use Case 12:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up1) US 03.01.01, 03.01.02, 03.01.03: **Create User Profile**
 
