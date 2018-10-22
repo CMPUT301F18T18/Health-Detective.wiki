@@ -1,9 +1,24 @@
 # Release Plan
 
+## Table of Contents
+* [Major Releases](#Maj)
+    * [v1.0.0](#Maj1)
+    * [v2.0.0](#Maj2)
+* [Minor Releases](#Min)
+    * [v0.1.0](#Min1)
+    * [v0.2.0](#Min2)
+    * [v1.1.0](#Min3)
+    * [v1.2.0](#Min4)
+* [Schedule](#sch)
+
+<a name="Maj"></a>
+<br/>
 ## Major Release Planned Features
 
 *Full list of features planned to be fully implemented on release*
 
+<a name="Maj1"></a>
+<br/>
 ### v1.0.0 (*Project Part 4*)
 
 [Use Case 1:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb1) US 01.01.01, 01.01.02, & 01.01.03: **Create New Problem**
@@ -44,7 +59,8 @@
 
 [Use Case 25:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record**
 
-
+<a name="Maj2"></a>
+<br/>
 ### v2.0.0 (*Project Part 5*)
 [Use Case 16:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s2) US 04.02.01: **Search Problems by Geo-location**
 
@@ -62,11 +78,14 @@
 
 [Use case 27:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl2) US 11.04.01: **See Body Location**
 
-
+<a name="Min"></a>
+<br/>
 ## Minor Release Planned Features
 
 *New Features planned to be fully implemented on release*
 
+<a name="Min1"></a>
+<br/>
 ### v0.1.0
 [Use Case 1:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb1) US 01.01.01, 01.01.02, & 01.01.03: **Create New Problem**
 
@@ -86,6 +105,8 @@
 
 [Use Case 14:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up3) US 03.03.01: **Retrieve Contact Information From Username**
 
+<a name="Min2"></a>
+<br/>
 ### v0.2.0
 
 [Use Case 6:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd1) US 02.01.01: **View All Records of a Problem**
@@ -104,7 +125,8 @@
 
 [Use Case 24:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#gl1) US 02.03.01 & 10.01.01: **Add a Geo Location to Record**
 
-
+<a name="Min3"></a>
+<br/>
 ### v1.1.0
 
 [Use Case 11:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd5) US 02.10.01: **Slideshow Mode**
@@ -115,6 +137,8 @@
 
 [Use Case 25:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record**
 
+<a name="Min4"></a>
+<br/>
 ### v1.2.0
 
 [Use Case 16:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s2) US 04.02.01: **Search Problems by Geo-location**
@@ -129,6 +153,8 @@
 
 [Use case 27:](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl2) US 11.04.01: **See Body Location**
 
+<a name="sch"></a>
+<br/>
 # Schedule
 
 ![](https://i.imgur.com/tSGKkGs.png)
