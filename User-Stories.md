@@ -21,3 +21,41 @@ As a patient, I want to delete a problem of mine.
 
 **US 01.05.01** - 
 As a patient I want to add records (photos, locations, comments) to problems.
+
+##Record Details
+
+**US 02.01.01** - 
+As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
+
+**US 02.02.01** - 
+As a patient, I want to add records to problems.
+
+**US 02.03.01** - 
+As a patient, records can have a geo-location.
+
+**US 02.04.01** - 
+As a patient, records can have a body location.
+
+**US 02.05.01** - 
+As a patient, records can have a title and comment.
+
+**US 02.06.01** - 
+As a patient, records can have a photo.
+
+**US 02.07.01** - 
+As care provider, I want to add new comment records to a problem for my patients.
+
+**US 02.08.01** - 
+As a patient, records have a timestamp.
+
+**US 02.09.01** - 
+As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
+
+**US 02.10.01** - 
+As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
+
+##User Profile
+
+
+
+
