@@ -22,7 +22,7 @@ As a patient, I want to delete a problem of mine.
 **US 01.05.01** - 
 As a patient I want to add records (photos, locations, comments) to problems.
 
-##Record Details
+## Record Details
 
 **US 02.01.01** - 
 As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
@@ -54,7 +54,7 @@ As a patient, I want some method of helping me take consistent photos, so that w
 **US 02.10.01** - 
 As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
 
-##User Profile
+## User Profile
 
 
 
