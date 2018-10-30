@@ -56,6 +56,33 @@ As a patient, I need to have a slideshow mode whereby photo records of a problem
 
 ## User Profile
 
+**US 03.01.01** - 
+As a patient, I want a profile with a unique userid and my contact information.
+
+**US 03.01.02** - 
+As a patient, I want the minimum userid to be at least 8 characters.
+
+**US 03.01.03** - 
+As a patient, I want the contact information to include an email address and a phone number.
+
+**US 03.02.01** - 
+As a patient, I want to edit the contact information in my profile.
+
+**US 03.03.01** - 
+As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
+
+## Searching
+
+**US 04.01.01** - 
+As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
+
+**US 04.02.01** - 
+As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+
+**US 04.03.01** - 
+As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular _body-location_.
+
+## Patient Assigned
 
 
 
