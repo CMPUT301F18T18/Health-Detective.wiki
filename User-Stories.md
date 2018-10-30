@@ -1,5 +1,5 @@
 # User Stories
-### Task Basics
+## Task Basics
 
 **US 01.01.01** - 
 As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
