@@ -53,7 +53,7 @@ Record (Add/Edit)\
 High quality versions in doc/ folder or right-click and "View Image"\
 The record (add/edit) screen displays the title of record, the front and back figure of body, body photos, comments, map with geolocation of this record, and all photos taken for this record. It also allows user to add new record by filling in the information mentioned before or edit any part of existing record. 
 
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Add%20a%20title%20–%2014.jpg)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Add%20a%20title%20%E2%80%93%20UC7.jpg)
 
 ## Storyboard
 High quality versions in doc/ folder or right-click and "View Image"
