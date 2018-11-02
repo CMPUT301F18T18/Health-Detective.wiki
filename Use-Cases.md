@@ -63,7 +63,7 @@ Use case 1:
 |Includes|Edit Problem ([Use Case 3](#tb3))|
 |Basic Flow|1. System creates a new problem with empty title and description fields within the users problem space. The start date is set by default to the current time<br/> 2. System implements Edit Problem Use Case.|
 |Alternative Flow||
-|Exceptions|_Failed to create problem exception_ <br/> 1. Notify user that the problem was not created and they should try again.|
+|Exceptions||
 
 
 <a name="tb2"></a>
