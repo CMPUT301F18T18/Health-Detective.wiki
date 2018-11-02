@@ -47,7 +47,7 @@ Record List\
 High quality versions in doc/ folder or right-click and "View Image"\
 The record list screen displays a menu button, a search button, and a list of editable, deletable records with body photo attached. 
 
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Add%20a%20record%20–%2016.jpg)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Add%20a%20record%20%E2%80%93%20UC5.jpg)
 
 Record (Add/Edit)\
 High quality versions in doc/ folder or right-click and "View Image"\
