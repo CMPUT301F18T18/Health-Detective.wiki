@@ -2,13 +2,21 @@
 ## UI Mockups
 
 Login Screen
+
 Sign Up Screen
+
 Care Provider Main Screen (Patient List)
+
 Patient Main Screen (Problem List)
+
 Problem (View/Edit/Add)
+
 Search
+
 Location View
+
 Record List
+
 Record (Add/Edit)
 
 ## Storyboard
