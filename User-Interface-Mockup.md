@@ -38,12 +38,12 @@ High quality versions in doc/ folder or right-click and "View Image"
 Record List
 High quality versions in doc/ folder or right-click and "View Image"
 
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Add%20a%20record%20-%2016.jpg)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Add%20a%20record%20–%2016.jpg)
 
 Record (Add/Edit)
 High quality versions in doc/ folder or right-click and "View Image"
 
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Add%20a%20record%20-%2017.jpg)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Add%20a%20record%20–%2017.jpg)
 
 ## Storyboard
 High quality versions in doc/ folder or right-click and "View Image"
