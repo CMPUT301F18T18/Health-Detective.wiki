@@ -23,7 +23,7 @@ High quality versions in doc/ folder or right-click and "View Image"
 Problem (View/Edit/Add)
 High quality versions in doc/ folder or right-click and "View Image"
 
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Patient%20Main%20Edit%20Problem%20-%202.png)
 
 Search
 High quality versions in doc/ folder or right-click and "View Image"
