@@ -56,5 +56,5 @@ The record (add/edit) screen displays the title of record, the front and back fi
 ![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Add%20a%20title%20%E2%80%93%20UC7.jpg)
 
 ## Storyboard
-High quality versions in doc/ folder or right-click and "View Image"
+Higher quality version available in doc/ folder (StoryBoard CroppedFullSizeHQ.jpg). Right-click and select "View Image" to display image bigger.
 ![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/StoryBoard%20CroppedQuarterSize90.jpg)
