@@ -21,7 +21,7 @@ Problem (View/Edit/Add)
 
 Search
 High quality versions in doc/ folder or right-click and "View Image"
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Search%20Results.jpg)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Search%20results.jpg)
 
 Location View
 
