@@ -208,7 +208,7 @@ Use Case 9:
 |Constraints|Cannot be in the future|
 |Basic Flow|1. User clicks Add a Record<br/> 2. System prompts user to add a time<br/> 3. User picks a time to be attached to the record and hits add button<br/> 4. Systems adds chosen time to the record|
 |Alternative Flow||
-|Exceptions|_User does not choose time_<br/> 3.1 System stays with dialog time picker open until user chooses time<br/> 3.1 (or) system adds a default time in (current time)<br/> 3.2 Go back to 3|
+|Exceptions|_User does not want to choose alternative time_<br/> 3.1 System adds a default time in (current time)<br/> 3.2 Go to 4|
 |Related Artifact|[Use case 5](#tb5)|
 
 <a name="rd4"></a>
@@ -226,7 +226,7 @@ Use Case 10:
 |Postcondition|Picture has been taken and correctly lines up with previous pictures|
 |Basic Flow|1. User clicks “add a photo to the record”<br/> 2. System  opens up camera and displays guiding lines<br/> 3. User takes photo<br/> 4. System confirms the user wants it<br/> 5. User adds photo|
 |Alternative Flow||
-|Exceptions|_There is no old photo in the system_<br/> 4.1 System will just save the photo without comparing|
+|Exceptions|_There is no old photo in the system_<br/> 4.1 System will just save the photo without showing comparison|
 
 <a name="rd5"></a>
 <br/>
@@ -244,7 +244,7 @@ Use Case 11:
 |Constraints|User can only go through however many photos they added to the record|
 |Basic Flow|1. User clicks photo<br/> 2. System full screens photo “slideshow mode”<br/> 3. User can swipe back and forth through all the photos<br/> 4. System changes photo on screen based on which way user chooses (forwards/backwards)<br/> 5. User hits exit slideshow button<br/> 6. System goes back to records screen|
 |Alternative Flow||
-|Exceptions|_There are no photos added in the record_<br/> 2.1 System alerts the user there are no photos for slideshow mode<br/> 2.2 System exits out of slideshow mode<br/> _User gets to end photo_<br/> 4.1 System stays on last photo and doesn’t move again<br/> 4.2 Go to 3|
+|Exceptions|_There are no photos added in the record_<br/> 2.1 System alerts the user there are no photos for slideshow mode<br/> 2.2 System exits out of slideshow mode<br/> _User gets to last photo_<br/> 4.1 System stays on last photo and doesn’t go forward any longer; can go backwards<br/> 4.2 Go to 3|
 
 <a name="up1"></a>
 <br/>
@@ -281,7 +281,7 @@ Use Case 13:
 |Constraints|Email address and phone number must be valid|
 |Basic Flow|1. System prompts user with space to edit their contact information<br/> 2. User enters new contact information and selects “Save”<br/> 3. System indicates that contact information has been altered and returns to main screen|
 |Alternative Flow|_User Cancels_<br/> 1. System prompts user with space to edit their contact information<br/> 2 User presses the back button<br/> 3. System brings user back to previous screen without altering contact information|
-|Exceptions|_Contact information is invalid_<br/> 2.1. User chooses the “Save” option<br/> 2.1. System indicates any incorrect fields<br/> 2.1. User edits incorrect fields and returns to step 2|
+|Exceptions|_Contact information is invalid_<br/> 2.1 User chooses the “Save” option<br/> 2.2 System indicates any incorrect fields<br/> 2.3 User edits incorrect fields and returns to step 2|
 |Related Artifacts|[Use case 12](#up1)|
 
 <a name="up3"></a>
@@ -317,7 +317,7 @@ Use Case 15:
 |Constraints|1. Keywords must be a single word<br/> 2. Keywords cannot be larger than 100 characters|
 |Basic Flow|1. Search icon in top bar is selected<br/> 2. Search box expands<br/> 3. Keywords are entered via a text-box<br/> 4. “Search” button is pressed<br/> 5. Problems are retrieved<br/> 6. Problems are displayed with Use Case 2<br/>|
 |Alternative Flow||
-|Exceptions||
+|Exceptions|_Keyword cannot be found_<br/> 4.1 System notifies user that keyword cannot be found<br/> 4.2 Return to 3|
 
 
 <a name="s2"></a>
@@ -337,7 +337,7 @@ Use Case 16:
 |Constraints|1. Keywords must be a single word<br/> 2. Keywords cannot be larger than 100 characters|
 |Basic Flow|1. Search icon in top bar is selected<br/> 2. Search box expands<br/> 3. Keywords are entered via a text-box<br/> 4. “Search” button is pressed<br/> 5. Sort by geolocation button is pressed<br/> 6. Geolocation is selected by dialog<br/> 7. Problems are retrieved<br/> 8. Problems are displayed with Use Case 2<br/>|
 |Alternative Flow||
-|Exceptions||
+|Exceptions|_Geo-location cannot be found_<br/> 4.1 System notifies user that keyword cannot be found<br/> 4.2 Return to 3|
 
 
 <a name="s3"></a>
@@ -357,7 +357,7 @@ Use Case 17:
 |Constraints|1. Keywords must be a single word<br/> 2. Keywords cannot be larger than 100 characters|
 |Basic Flow|1. Search icon in top bar is selected<br/> 2. Search box expands<br/> 3. Keywords are entered via a text-box<br/> 4. “Search” button is pressed<br/> 5. Sort by body location button is pressed<br/> 6. Body location is selected by dialog<br/> 7. Problems are retrieved<br/> 8. Problems are displayed with Use Case 2<br/>|
 |Alternative Flow||
-|Exceptions||
+|Exceptions|_Body Location cannot be found_<br/> 4.1 System notifies user that keyword cannot be found<br/> 4.2 Return to 3|
 
 <a name="pa"></a>
 <br/>
@@ -390,8 +390,8 @@ Use Case 19:
 |Precondition|Must be a care provider|
 |Postcondition|Care provider assigned to patient|
 |Basic Flow|1. Care provider selects add patient<br/> 2. System prompts user to add patient information<br/> 3. Care provider adds patients information and clicks submit<br/> 4. System adds patient to Care providers list of patients|
-|Alternative Flow||
-|Exceptions|_Care provider cancels addition of patient_<br/> 3.1 Return to 1 |
+|Alternative Flow|3.1 Care Provider cancels addition of patient<br/> 3.2 Return to previous screen|
+|Exceptions||
 
 <a name="cp2"></a>
 <br/>
@@ -426,7 +426,7 @@ Use Case 21:
 |Includes|[Use case 1](#tb1), [Use case 3](#tb3), [Use case 4](#tb4)|
 |Basic Flow|1. System presents user with problems screen<br/> 2. User adds new problem or edits existing one<br/> 3. System stores changes locally and notifies user that the changes with be made once connectivity is regained|
 |Alternative Flow||
-|Exceptions|_System unable to sync data_<br/> 1. System notifies user that and error has occurred and that the problem they added/edited will not be updated in the database|
+|Exceptions|_System unable to sync data_<br/> 1.1 System notifies user that and error has occurred and that the problem they added/edited will not be updated in the database|
 
 <a name="p1"></a>
 <br/>
@@ -444,7 +444,7 @@ Use Case 22:
 |Constraints|Maximum of 10 photos per record, maximum size of 65535 bytes|
 |Basic Flow|1. User indicates they wish to add a photo<br/> 2. System prompts for photo selection<br/> 3. User selects photo to add<br/> 4. System adds photo|
 |Alternative Flow||
-|Exceptions|_User cancels out_<br/> 1. System stops add photo procedure|
+|Exceptions|_User cancels_<br/> 3.1 User decides to cancel photo addition<br/> 3.2 Return to previous screen|
 
 <a name="p2"></a>
 <br/>
@@ -478,7 +478,7 @@ Use Case 24:
 |Postcondition|Geo location is saved under chosen record|
 |Basic Flow|1. User clicks on map<br/> 2. User adds a new pin for location<br/> 3. User choose to save<br/> 4. System brings user back to record view. |
 |Alternative Flow||
-|Exceptions|_Cancel adding location_<br/> 1.1  User does not want to add geolocation for record<br/> 1.2 user clicks on area out of the the map|
+|Exceptions|_Cancel adding location_<br/> 1.1  User does not want to add geolocation for record<br/> 1.2 user clicks on area out of the the map<br/> 1.3 Return to previous screen|
 
 <a name="gl2"></a>
 <br/>
