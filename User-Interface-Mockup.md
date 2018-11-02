@@ -35,7 +35,7 @@ Search\
 High quality versions in doc/ folder or right-click and "View Image"\
 The search screen displays a back button, a search button, and a list of search results. 
 
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Search%20results.jpg)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Search%20results%20-%20UC15.jpg)
 
 Location View\
 High quality versions in doc/ folder or right-click and "View Image"\
