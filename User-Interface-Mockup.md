@@ -11,7 +11,7 @@ Sign Up Screen\
 High quality versions in doc/ folder or right-click and "View Image"\
 The sign up screen allows user to enter user name and contact information, select role either as a patient or a care provider. 
 
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Sing%20up%20–%201.jpg)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Sign%20up.jpg)
 
 Care Provider Main Screen (Patient List)\
 High quality versions in doc/ folder or right-click and "View Image"\
