@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F18T18/Health-Detective/blob/master/doc/UML.png)
