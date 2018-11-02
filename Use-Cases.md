@@ -81,7 +81,7 @@ Use Case 2:
 |Postcondition|Problems are displayed on screen|
 |Basic Flow|1. User logs in<br/> 2. System requests the list of problems associated with user, from local database or cloud<br/> 3. System displays list of problems|
 |Alternative Flow||
-|Exceptions|_Unable to properly display problems_<br/>1. System warns user that some problems may be corrupted and could not be loaded|
+|Exceptions|_Unable to properly display problems_<br/>2. System warns user that some problems may be corrupted and could not be loaded<br/> 2.1 Return to 1|
 
 <a name="tb3"></a>
 <br/>
