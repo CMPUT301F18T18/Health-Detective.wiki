@@ -29,7 +29,7 @@ Problem (View/Edit/Add)\
 High quality versions in doc/ folder or right-click and "View Image"\
 The problem (view/edit/add) displays a menu button, a search button, and allows user to add new problem by entering title, date and description. 
 
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Patient%20Main%20Edit%20Problem%20-%202.png)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Patient%20Main%20Edit%20Problem%20-%20UC1.png)
 
 Search\
 High quality versions in doc/ folder or right-click and "View Image"\
