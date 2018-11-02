@@ -17,7 +17,7 @@ Care Provider Main Screen (Patient List)\
 High quality versions in doc/ folder or right-click and "View Image"\
 The care provider main screen displays a menu button, a search button, an add new patient button and a list of patients. Each patient in the list is deletable.
 
-![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Care%20provider%20Main%20–%2023.jpg)
+![StoryBoard](https://raw.githubusercontent.com/CMPUT301F18T18/Health-Detective/master/doc/Care%20provider%20Main.jpg)
 
 Patient Main Screen (Problem List)\
 High quality versions in doc/ folder or right-click and "View Image"\
