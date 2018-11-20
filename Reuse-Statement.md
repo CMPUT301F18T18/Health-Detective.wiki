@@ -1,5 +1,5 @@
 ###  Dependencies <br />
-Jest-Droid from https://github.com/searchbox-io/Jest
+Jest-Droid by SearchBox: https://github.com/searchbox-io/Jest
 
 ### Code Reuse
 Author: Tyler V <br />
