@@ -1,3 +1,7 @@
+###  Dependencies <br />
+Jest-Droid from https://github.com/searchbox-io/Jest
+
+### Code Reuse
 Author: Tyler V <br />
 Date: July 13, 2018 <br />
 Date Accessed: November 14, 2018<br />
