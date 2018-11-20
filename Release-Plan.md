@@ -161,36 +161,36 @@
 
 |  **Task** | **Start Date** | **Duration (days)** | **Status** |
 |  :------: | :------: | :------: | :------: |
-|  **V1.0.0** | Fri Nov 02 2018 | 17 | Upcoming |
-|  **V2.0.0** | Tue Nov 20 2018 | 13 | Upcoming |
-|  **V0.1.0** | Fri Nov 02 2018 | 7 | Upcoming |
-|  **V0.2.0** | Sat Nov 10 2018 | 7 | Upcoming |
-|  **V1.1.0** | Sat Nov 17 2018 | 7 | Upcoming |
+|  **V1.0.0** | Fri Nov 20 2018 | 17 | Complete |
+|  **V2.0.0** | Tue Dec 2 2018 | 13 | Upcoming |
+|  **V0.1.0** | Fri Nov 02 2018 | 7 | Complete |
+|  **V0.2.0** | Sat Nov 10 2018 | 7 | Complete |
+|  **V1.1.0** | Sat Nov 17 2018 | 7 | Starting |
 |  **V1.2.0** | Sat Nov 24 2018 | 7 | Upcoming |
-|  **[Use Case 1](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb1)** | Mon Nov 05 2018  | 4 | Upcoming |
-|  **[Use Case 2](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb2)** | Fri Nov 02 2018  | 4 | Upcoming |
-|  **[Use Case 3](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb3)** | Mon Nov 05 2018  | 7 | Upcoming |
-|  **[Use Case 4](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb4)** | Fri Nov 09 2018  | 1 | Upcoming |
-|  **[Use Case 5](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb5)** | Wed Nov 07 2018  | 2 | Upcoming |
-|  **[Use Case 6](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd1)** | Fri Nov 09 2018  | 4 | Upcoming |
-|  **[Use Case 7](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd6)** | Sun Nov 11 2018  | 3 | Upcoming |
-|  **[Use Case 8](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd2)** | Mon Nov 12 2018  | 3 | Upcoming |
-|  **[Use Case 9](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd3)** | Fri Nov 09 2018  | 1 | Upcoming |
-|  **[Use Case 10](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd4)** | Fri Nov 09 2018 | 8 | Upcoming |
-|  **[Use Case 11](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd5)** | Mon Nov 12 2018 | 6 | Upcoming |
-|  **[Use Case 12](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up1)** | Fri Nov 02 2018 | 1 | Upcoming |
-|  **[Use Case 13](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up2)** | Fri Nov 02 2018 | 2 | Upcoming |
-|  **[Use Case 14](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up3)** | Sat Nov 03 2018 | 3 | Upcoming |
-|  **[Use Case 15](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s1)** | Mon Nov 12 2018 | 3 | Upcoming |
-|  **[Use Case 16](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s2)** | Tue Nov 20 2018 | 7 | Upcoming |
-|  **[Use Case 17](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s3)** | Wed Nov 21 2018 | 7 | Upcoming |
-|  **[Use Case 18](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#pa)** | Tue Nov 20 2018 | 3 | Upcoming |
-|  **[Use Case 19](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#cp1)** | Fri Nov 23 2018 | 1 | Upcoming |
-|  **[Use Case 20](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#cp2)** | Sat Nov 24 2018 | 1 | Upcoming |
-|  **[Use Case 21](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#ob)** | Fri Nov 02 2018 | 22 | Upcoming |
-|  **[Use Case 22](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#p1)** | Wed Nov 07 2018 | 7 | Upcoming |
-|  **[Use Case 23](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#p2)** | Sat Nov 10 2018 | 7 | Upcoming |
-|  **[Use Case 24](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#gl1)** | Wed Nov 07 2018 | 10 | Upcoming |
-|  **[Use Case 25](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#gl2)** | Tue Nov 13 2018 | 7 | Upcoming |
-|  **[Use case 26](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl1)** | Tue Nov 20 2018 | 10 | Upcoming |
-|  **[Use case 27](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl2)** | Mon Nov 26 2018 | 4 | Upcoming |
+|  **[Use Case 1](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb1)** | Mon Nov 05 2018  | 4 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete*|
+|  **[Use Case 2](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb2)** | Fri Nov 02 2018  | 4 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 3](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb3)** | Mon Nov 05 2018  | 7 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 4](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb4)** | Fri Nov 09 2018  | 1 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 5](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#tb5)** | Wed Nov 07 2018  | 2 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 6](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd1)** | Fri Nov 09 2018  | 4 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 7](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd6)** | Sun Nov 11 2018  | 3 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 8](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd2)** | Mon Nov 12 2018  | 3 | Domain: *Complete*<br>Presentation: *Starting*<br>Database: *Complete* |
+|  **[Use Case 9](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd3)** | Fri Nov 09 2018  | 1 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 10](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd4)** | Fri Nov 09 2018 | 8 | Domain: *N/A*<br>Presentation: *Starting*<br>Database: *N/A* |
+|  **[Use Case 11](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#rd5)** | Mon Nov 12 2018 | 6 | Domain: *N/A*<br>Presentation: *Complete*<br>Database: *N/A* |
+|  **[Use Case 12](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up1)** | Fri Nov 02 2018 | 1 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 13](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up2)** | Fri Nov 02 2018 | 2 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 14](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#up3)** | Sat Nov 03 2018 | 3 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Complete* |
+|  **[Use Case 15](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s1)** | Mon Nov 12 2018 | 3 | Domain: *Upcoming*<br>Presentation: *Started*<br>Database: *Upcoming* |
+|  **[Use Case 16](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s2)** | Tue Nov 20 2018 | 7 | Domain: *Upcoming*<br>Presentation: *Started*<br>Database: *Upcoming* |
+|  **[Use Case 17](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#s3)** | Wed Nov 21 2018 | 7 | Domain: *Upcoming*<br>Presentation: *Started*<br>Database: *Upcoming* |
+|  **[Use Case 18](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#pa)** | Tue Nov 20 2018 | 3 | Domain: *Complete*<br>Presentation: *Starting*<br>Database: *Complete* |
+|  **[Use Case 19](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#cp1)** | Fri Nov 23 2018 | 1 | Domain: *Complete*<br>Presentation: *Starting*<br>Database: *Complete* |
+|  **[Use Case 20](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#cp2)** | Sat Nov 24 2018 | 1 | Domain: *Complete*<br>Presentation: *Starting*<br>Database: *Complete* |
+|  **[Use Case 21](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#ob)** | Fri Nov 02 2018 | 22 | Domain: *Complete*<br>Presentation: *Complete*<br>Database: *Starting* |
+|  **[Use Case 22](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#p1)** | Wed Nov 07 2018 | 7 | Domain: *Starting*<br>Presentation: *Starting*<br>Database: *Starting* |
+|  **[Use Case 23](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#p2)** | Sat Nov 10 2018 | 7 | Domain: *Starting*<br>Presentation: *Complete*<br>Database: *Starting* |
+|  **[Use Case 24](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#gl1)** | Wed Nov 07 2018 | 10 | Domain: *Starting*<br>Presentation: *Starting*<br>Database: *Starting* |
+|  **[Use Case 25](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#gl2)** | Tue Nov 13 2018 | 7 | Domain: *Starting*<br>Presentation: *Starting*<br>Database: *Starting* |
+|  **[Use case 26](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl1)** | Tue Nov 20 2018 | 10 | Domain: *Starting*<br>Presentation: *Starting*<br>Database: *Starting* |
+|  **[Use case 27](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl2)** | Mon Nov 26 2018 | 4 | Domain: *Starting*<br>Presentation: *Placeholder in Place*<br>Database: *Starting* |
