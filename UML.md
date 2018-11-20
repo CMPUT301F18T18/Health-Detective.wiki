@@ -11,4 +11,4 @@
 ![Bottom Half of UML](https://github.com/CMPUT301F18T18/Health-Detective/blob/master/doc/BottomHalfUml.png?raw=true)
 
 ## Modified UML
-(https://github.com/CMPUT301F18T18/Health-Detective/blob/master/doc/UML.pdf?raw=true)
+![UML in pdf format](https://github.com/CMPUT301F18T18/Health-Detective/blob/master/doc/UML.pdf?raw=true)
