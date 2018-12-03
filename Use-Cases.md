@@ -532,3 +532,20 @@ Use Case 27:
 |Basic Flow|1. User selects body location (on drawing) to view images relating to that body part<br/> 2. System brings up all body location photos related to the selected part<br/> 3. User selects body location photo<br/> 4. System displays photo along with where the problem occurs on the photo|
 |Alternative Flow||
 |Exceptions||
+
+<a name="bl3"></a>
+<br/>
+Use Case 28:
+
+|Type|Description|
+|----|-----------|
+|Addressed User Stories|11.07.01|
+|Name|Remove Body Location|
+|Actors|Patient|
+|Goal|Remove a body location photo|
+|Trigger|Remove location|
+|Precondition|Record and body location must exist|
+|Postcondition|Body-Location picture is deleted|
+|Basic Flow|1. User selects body location (on drawing) to view images relating to that body part<br/> 2. System brings up all body location photos related to the selected part<br/> 3. User indicates to remove body location photo.|
+|Alternative Flow||
+|Exceptions||
