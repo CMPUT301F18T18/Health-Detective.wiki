@@ -20,8 +20,8 @@ Terms: [Google APIs Terms of Service](https://developers.google.com/terms/)
 
 ## Gradle
 
-Website: [Gradle Build Tool](https://gradle.org/)
-License: [Gradle License](https://github.com/gradle/gradle/blob/master/LICENSE)<br />
+Website: [Gradle Build Tool](https://gradle.org/)<br />
+License: [Gradle License](https://github.com/gradle/gradle/blob/master/LICENSE)
 
 ## Jest Droid 6.3.1
 
