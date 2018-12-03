@@ -194,3 +194,7 @@
 |  **[Use Case 25](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#gl2)** | Tue Nov 13 2018 | 7 | Completed (On Schedule) |
 |  **[Use case 26](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl1)** | Tue Nov 20 2018 | 10 | Completed (Behind Schedule) |
 |  **[Use case 27](https://github.com/CMPUT301F18T18/Health-Detective/wiki/Use-Cases#bl2)** | Mon Nov 26 2018 | 4 | Completed (Behind Schedule) |
+
+## Wow Factors
+- Sleek UI
+- Backend entirely decoupled from android
