@@ -19,6 +19,7 @@ _User Profile_ <br/>
 [Use Case 12:](#up1) US 03.01.01, 03.01.02, 03.01.03: **Create User Profile** <br/>
 [Use Case 13:](#up2) US 03.02.01: **Edit Profile Contact Information** <br/>
 [Use Case 14:](#up3) US 03.03.01: **Retrieve Contact Information From Username** <br/>
+[Use Case 15:](#up4) US 03.04.01, 03.05.01, 03.06.01, 03.07.01: **Account access through short code**<br />
 
 _Searching_ <br/>
 [Use Case 15:](#s1) US 04.01.01: **Search Problems** <br/>
@@ -302,9 +303,26 @@ Use Case 14:
 |Alternative Flow||
 |Exceptions||
 
-<a name="s1"></a>
+<a name="up4"></a>
 <br/>
 Use Case 15:
+
+|Type|Description|
+|----|-----------|
+|Addresses User Stories|US 03.04.01, 03.05.01, 03.06.01, 03.07.01|
+|Name|Account access through short code|
+|Actors|Patient, Care provider|
+|Goal|All account interactions can use a short code|
+|Trigger|User wants to access or share account|
+|Precondition|User exists and has their short code|
+|Postcondition|On success user gives phone or care provider access to their account|
+|Basic Flow| 1. User gets their short code and inputs it on a device<br /> 2. System allows device/care provider to access their profile.|
+|Alternative Flow| 1. User adds a device then logs out<br /> 2. System remembers this user as the last logged in user.<br /> 3. User reopens app<br /> 4. Device logs in as user|
+|Exceptions||
+
+<a name="s1"></a>
+<br/>
+Use Case 16:
 
 |Type|Description|
 |----|-----------|
@@ -323,7 +341,7 @@ Use Case 15:
 
 <a name="s2"></a>
 <br/>
-Use Case 16:
+Use Case 17:
 
 |Type|Description|
 |----|-----------|
@@ -343,7 +361,7 @@ Use Case 16:
 
 <a name="s3"></a>
 <br/>
-Use Case 17:
+Use Case 18:
 
 |Type|Description|
 |----|-----------|
@@ -362,7 +380,7 @@ Use Case 17:
 
 <a name="pa"></a>
 <br/>
-Use Case 18:
+Use Case 19:
 
 |Type|Description|
 |----|-----------|
@@ -379,7 +397,7 @@ Use Case 18:
 
 <a name="cp1"></a>
 <br/>
-Use Case 19:
+Use Case 20:
 
 |Type|Description|
 |----|-----------|
@@ -396,7 +414,7 @@ Use Case 19:
 
 <a name="cp2"></a>
 <br/>
-Use Case 20:
+Use Case 21:
 
 |Type|Description|
 |----|-----------|
@@ -413,7 +431,7 @@ Use Case 20:
 
 <a name="ob"></a>
 <br/>
-Use Case 21:
+Use Case 22:
 
 |Type|Description|
 |----|-----------|
@@ -431,7 +449,7 @@ Use Case 21:
 
 <a name="p1"></a>
 <br/>
-Use Case 22:
+Use Case 23:
 
 |Type|Description|
 |----|-----------|
@@ -449,7 +467,7 @@ Use Case 22:
 
 <a name="p2"></a>
 <br/>
-Use Case 23:
+Use Case 24:
 
 |Type|Description|
 |----|-----------|
@@ -466,7 +484,7 @@ Use Case 23:
 
 <a name="gl1"></a>
 <br/>
-Use Case 24:
+Use Case 25:
 
 |Type|Description|
 |----|-----------|
@@ -483,7 +501,7 @@ Use Case 24:
 
 <a name="gl2"></a>
 <br/>
-Use Case 25:
+Use Case 26:
 
 |Type|Description|
 |----|-----------|
@@ -501,7 +519,7 @@ Use Case 25:
 
 <a name="bl1"></a>
 <br/>
-Use Case 26:
+Use Case 27:
 
 |Type|Description|
 |----|-----------|
@@ -519,7 +537,7 @@ Use Case 26:
 
 <a name="bl2"></a>
 <br/>
-Use Case 27:
+Use Case 28:
 
 |Type|Description|
 |----|-----------|
@@ -536,7 +554,7 @@ Use Case 27:
 
 <a name="bl3"></a>
 <br/>
-Use Case 28:
+Use Case 29:
 
 |Type|Description|
 |----|-----------|
