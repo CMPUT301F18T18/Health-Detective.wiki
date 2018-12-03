@@ -126,14 +126,14 @@ Use Case 5:
 
 |Type|Description|
 |----|-----------|
-|Addressed User Stories|US 01.05.01, US 02.02.01|
+|Addressed User Stories|US 01.05.01, US 02.02.01, US 11.05.01|
 |Name|Add a Record|
 |Actors|Patient|
 |Goal|Add records such as photos, locations, and comments to a specific problem|
 |Trigger|User selects the "+" Button|
 |Precondition|User must be patient, and logged in. Problem must already exist|
 |Postcondition|Record has been attached to a problem|
-|Includes|Add a Photo ([Use case 22](#p1)), Add a Geo Location to Record ([Use case 24](#gl1)), Add Title and Comment to Record ([Use case 7](#rd6)), Add a Time-stamp ([Use case 9](#rd3))|
+|Includes|Add a Photo ([Use case 22](#p1)), Add a Geo Location to Record ([Use case 24](#gl1)), Add Title and Comment to Record ([Use case 7](#rd6)), Add a Time-stamp ([Use case 9](#rd3)), Add Body Location ([Use case 26](#bl1))|
 |Basic Flow|1. User selects problem they wish to add record too<br/> 2. System displays problems attributes<br/> 3. User selects “add record”<br/> 4. System displays “add record” activity<br/> 5. User adds desired information to the record and submits<br/> 6. System adds record to problem|
 |Alternative Flow||
 |Exceptions|_User cancels record addition_<br/> 3.1 Return to 2|
