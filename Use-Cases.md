@@ -504,14 +504,15 @@ Use Case 26:
 
 |Type|Description|
 |----|-----------|
-|Addressed User Stories|US 02.04.01, 11.01.01, 11.02.01, 11.03.01|
+|Addressed User Stories|US 02.04.01, 11.01.01, 11.02.01, 11.03.01, 11.06.01, 11.08.01, 11.09.01|
 |Name|Add Body Location Photo(s)|
 |Actors|Patient|
 |Goal|Create a reference to body locations for photos|
 |Trigger|"Add a photo" Button|
 |Precondition|Photo must exist, record must exist|
 |Postcondition|Photo has a saved body location|
-|Basic Flow|1. User decides to add  body location photo(s)<br/> 2. System prompts for body area<br/> 3. User picks body area on image<br/> 4. System prompts for image selection<br/> 5. User picks image<br/> 6. System allows user to specify where on the picture the problem is<br/> 7. User picks location<br/> 8. System registers photo|
+|Constraints|Body location photos should be stored on device|
+|Basic Flow|1. User decides to add  body location photo(s)<br/> 2. System prompts for body area<br/> 3. User picks body area on image<br/> 4. System prompts for image selection<br/> 5. User picks image<br/> 6. System allows user to specify where on the picture the problem is<br/> 7. User adds label<br/> 8. System registers photo|
 |Alternative Flow||
 |Exceptions||
 
