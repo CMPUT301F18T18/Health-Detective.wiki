@@ -46,6 +46,7 @@ _Geo-location and Maps_ <br/>
 _Body-Locations_ <br/>
 [Use case 26:](#bl1) US 02.04.01, 11.01.01, 11.02.01 & 11.03.01: **Add Body Location Photo(s)** <br/>
 [Use case 27:](#bl2) US 11.04.01: **See Body Location** <br/>
+[Use case 28:](#bl3) US 11.07.01: **Remove Body Location Photo** <br />
 
 <a name="tb1"></a>
 <br/>
