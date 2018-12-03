@@ -22,32 +22,32 @@ _User Profile_ <br/>
 [Use Case 15:](#up4) US 03.04.01, 03.05.01, 03.06.01, 03.07.01: **Account access through short code**<br />
 
 _Searching_ <br/>
-[Use Case 15:](#s1) US 04.01.01: **Search Problems** <br/>
-[Use Case 16:](#s2) US 04.02.01: **Search Problems by Geo-location** <br/>
-[Use Case 17:](#s3) US 04.03.01: **Search Problems by Body-location** <br/>
+[Use Case 16:](#s1) US 04.01.01: **Search Problems** <br/>
+[Use Case 17:](#s2) US 04.02.01: **Search Problems by Geo-location** <br/>
+[Use Case 18:](#s3) US 04.03.01: **Search Problems by Body-location** <br/>
 
 _Patient Assigned_ <br/>
-[Use Case 18:](#pa) US 06.01.01: **View Assigned Patients** <br/>
+[Use Case 19:](#pa) US 06.01.01: **View Assigned Patients** <br/>
 
 _Care Provider_ <br/>
-[Use Case 19:](#cp1) US 07.01.01: **Add Assigned Patients** <br/>
-[Use Case 20:](#cp2) US 07.01.02: **Browse Patient Problems** <br/>
+[Use Case 20:](#cp1) US 07.01.01: **Add Assigned Patients** <br/>
+[Use Case 21:](#cp2) US 07.01.02: **Browse Patient Problems** <br/>
 
 _Offline Behavior_ <br/>
-[Use Case 21:](#ob) US 08.01.01: **Add and Edit Problems Offline** <br/>
+[Use Case 22:](#ob) US 08.01.01: **Add and Edit Problems Offline** <br/>
 
 _Photographs_ <br/>
-[Use Case 22:](#p1) US 02.06.01, 09.01.01, 09.01.02, & 09.03.01: **Add a Photo** <br/>
-[Use Case 23:](#p2) US 09.02.01: **View Photos** <br/>
+[Use Case 23:](#p1) US 02.06.01, 09.01.01, 09.01.02, & 09.03.01: **Add a Photo** <br/>
+[Use Case 24:](#p2) US 09.02.01: **View Photos** <br/>
 
 _Geo-location and Maps_ <br/>
-[Use Case 24:](#gl1) US 02.03.01 & 10.01.01: **Add a Geo Location to Record** <br/>
-[Use Case 25:](#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record** <br/>
+[Use Case 25:](#gl1) US 02.03.01 & 10.01.01: **Add a Geo Location to Record** <br/>
+[Use Case 26:](#gl2) US 10.02.01 & 10.03.01: **View Geo Location for Record** <br/>
 
 _Body-Locations_ <br/>
-[Use case 26:](#bl1) US 02.04.01, 11.01.01, 11.02.01 & 11.03.01: **Add Body Location Photo(s)** <br/>
-[Use case 27:](#bl2) US 11.04.01: **See Body Location** <br/>
-[Use case 28:](#bl3) US 11.07.01: **Remove Body Location Photo** <br />
+[Use case 27:](#bl1) US 02.04.01, 11.01.01, 11.02.01 & 11.03.01: **Add Body Location Photo(s)** <br/>
+[Use case 28:](#bl2) US 11.04.01: **See Body Location** <br/>
+[Use case 29:](#bl3) US 11.07.01: **Remove Body Location Photo** <br />
 
 <a name="tb1"></a>
 <br/>
