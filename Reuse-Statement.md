@@ -1,22 +1,17 @@
-## Android Studio
-
-Website: [Android Studio and SDK tools](https://developer.android.com/studio/) <br />
-License: [Terms and conditios](https://developer.android.com/studio/terms)
-
 ## Android
 
 Website: [Android](https://www.android.com/)<br />
 Licenses: [Content License](https://source.android.com/setup/start/licenses)<br />
 
+## Android Studio
+
+Website: [Android Studio and SDK tools](https://developer.android.com/studio/) <br />
+License: [Terms and conditios](https://developer.android.com/studio/terms)
+
 ## Android Support Library
 
 Website: [Support Library](https://developer.android.com/topic/libraries/support-library/)<br />
 Licenses: [See Android](https://source.android.com/setup/start/licenses)
-
-## Junit4
-
-Website: [JUnit--About](https://junit.org/junit4/)<br />
-License: [JUnit--Project License](https://junit.org/junit4/license.html)
 
 ## Google Play Services api
 
@@ -32,6 +27,11 @@ License: [Gradle License](https://github.com/gradle/gradle/blob/master/LICENSE)<
 
 Website: [Jest Droid](https://github.com/searchbox-io/Jest/tree/6.x/jest-droid)<br />
 Terms: [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0)
+
+## Junit4
+
+Website: [JUnit--About](https://junit.org/junit4/)<br />
+License: [JUnit--Project License](https://junit.org/junit4/license.html)
 
 ## Code Reuse
 Author: Tyler V <br />
